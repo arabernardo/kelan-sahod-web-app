@@ -16,7 +16,7 @@ export default defineConfig({
   plugins: [
     vue(),
     // Vant components are imported only where they are used (smaller bundle).
-    Components({ resolvers: [VantResolver()], dts: 'components.d.ts' }),
+    Components({ resolvers: [VantResolver()], dts: 'types/components.d.ts' }),
   ],
 
   // Shown in Settings > About
