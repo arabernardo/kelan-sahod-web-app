@@ -502,3 +502,18 @@ body {
   font-size: 1.05rem;
   font-weight: 800;
 }
+
+.feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--van-cell-background);
+}
+
+.feedback__text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}

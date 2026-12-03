@@ -77,13 +77,13 @@ const languages = [
     </van-cell-group>
 
     <van-cell-group inset :title="copy.settings.feedbackTitle">
-      <van-cell :label="copy.settings.feedbackText" />
-      <van-cell>
+      <div class="feedback">
+        <p class="feedback__text">{{ copy.settings.feedbackText }}</p>
         <van-button round plain size="small" native-type="button" @click="openFeedback">
           {{ copy.settings.feedbackButton }}
         </van-button>
         <p v-if="feedbackError" class="feedback__error" role="alert">{{ copy.settings.feedbackError }}</p>
-      </van-cell>
+      </div>
     </van-cell-group>
 
     <van-cell-group inset :title="copy.about.title">
