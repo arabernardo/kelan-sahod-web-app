@@ -1,0 +1,79 @@
+<script setup lang="ts">
+import { onBeforeUnmount, onMounted, ref } from 'vue'
+import HomeScreen from './components/HomeScreen.vue'
+import SettingsScreen from './components/SettingsScreen.vue'
+import SetupScreen from './components/SetupScreen.vue'
+import Snow from './components/Snow.vue'
+import { copy } from './copy'
+import { SYNC_EVERY_MS } from './services/holidaySync'
+import { usePaydayStore } from './stores/payday'
+import { useSettingsStore } from './stores/settings'
+import { useThemeStore } from './stores/theme'
+import type { Schedule } from './types'
+
+type Screen = 'setup' | 'home' | 'settings'
+
+const settings = useSettingsStore()
+const payday = usePaydayStore()
+const theme = useThemeStore()
+
+const screen = ref<Screen>(settings.schedule ? 'home' : 'setup')
+
+function onSave(next: Schedule) {
+  settings.saveSchedule(next)
+  payday.refresh()
+  screen.value = 'home'
+  void payday.syncHolidays()
+}
+
+function onCancel() {
+  if (settings.schedule) screen.value = 'home'
+}
+
+// Keep the countdown fresh if the page stays open past midnight or comes back from the background.
+const REFRESH_EVERY_MS = 60_000
+let refreshTimer: ReturnType<typeof setInterval> | undefined
+let syncTimer: ReturnType<typeof setInterval> | undefined
+const onVisible = () => {
+  if (document.visibilityState === 'visible') payday.refresh()
+}
+
+onMounted(() => {
+  payday.refresh()
+  void payday.syncHolidays()
+  refreshTimer = setInterval(payday.refresh, REFRESH_EVERY_MS)
+  syncTimer = setInterval(() => void payday.syncHolidays(), SYNC_EVERY_MS)
+  document.addEventListener('visibilitychange', onVisible)
+})
+
+onBeforeUnmount(() => {
+  clearInterval(refreshTimer)
+  clearInterval(syncTimer)
+  document.removeEventListener('visibilitychange', onVisible)
+})
+</script>
+
+<template>
+  <main class="shell">
+    <Snow v-if="theme.season" :key="theme.season" :season="theme.season" />
+
+    <SetupScreen v-if="screen === 'setup'" :initial="settings.schedule" @save="onSave" @cancel="onCancel" />
+
+    <SettingsScreen v-else-if="screen === 'settings'" @back="screen = settings.schedule ? 'home' : 'setup'" />
+
+    <HomeScreen
+      v-else-if="payday.info"
+      :info="payday.info"
+      :season="theme.season"
+      @edit="screen = 'setup'"
+      @settings="screen = 'settings'"
+    />
+
+    <div v-else class="error" role="alert">
+      <p class="error__message">{{ copy.error.message }}</p>
+      <van-button type="primary" round native-type="button" @click="payday.refresh()">
+        {{ copy.error.retry }}
+      </van-button>
+    </div>
+  </main>
+</template>

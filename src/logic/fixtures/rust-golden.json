@@ -1,0 +1,6978 @@
+[
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-01-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-01-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-01-15",
+    "nominalDate": "2025-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2024-12-27",
+    "nominalDate": "2024-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2024-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2024-12-30",
+      "name": "Rizal Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2024-12-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2024-12-28"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-01-01",
+     "name": "New Year's Day",
+     "weekday": 3,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-02-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-02-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2025-02-28",
+    "nominalDate": "2025-02-28",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-02-14",
+    "nominalDate": "2025-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2025-02-15"
+     }
+    ]
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-03-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-03-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2025-03-31",
+    "nominalDate": "2025-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-03-14",
+    "nominalDate": "2025-03-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2025-03-15"
+     }
+    ]
+   },
+   "progress": 0.058823529411764705,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-04-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-04-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-04-15",
+    "nominalDate": "2025-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-03-31",
+    "nominalDate": "2025-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 3,
+     "state": "past"
+    },
+    {
+     "date": "2025-04-17",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2025-04-18",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2025-04-19",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-05-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-05-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-05-15",
+    "nominalDate": "2025-05-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-04-30",
+    "nominalDate": "2025-04-30",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-05-01",
+     "name": "Labor Day",
+     "weekday": 4,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-06-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-06-15",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2025-06-30",
+    "nominalDate": "2025-06-30",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-06-13",
+    "nominalDate": "2025-06-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2025-06-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2025-06-14"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-06-12",
+     "name": "Independence Day",
+     "weekday": 4,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-07-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-07-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-07-15",
+    "nominalDate": "2025-07-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-06-30",
+    "nominalDate": "2025-06-30",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-08-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-08-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-08-15",
+    "nominalDate": "2025-08-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-07-31",
+    "nominalDate": "2025-07-31",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-08-21",
+     "name": "Ninoy Aquino Day",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2025-08-25",
+     "name": "National Heroes Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-09-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-09-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-09-15",
+    "nominalDate": "2025-09-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-08-29",
+    "nominalDate": "2025-08-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2025-08-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2025-08-30"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-10-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-10-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-10-15",
+    "nominalDate": "2025-10-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-09-30",
+    "nominalDate": "2025-09-30",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-11-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-11-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2025-11-28",
+    "nominalDate": "2025-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2025-11-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2025-11-29"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2025-11-14",
+    "nominalDate": "2025-11-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2025-11-15"
+     }
+    ]
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-11-01",
+     "name": "All Saints' Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2025-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 7,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-12-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2025-12-15",
+    "nominalDate": "2025-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-11-28",
+    "nominalDate": "2025-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2025-11-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2025-11-29"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-25",
+     "name": "Christmas Day",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2025-12-30",
+     "name": "Rizal Day",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2025-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 3,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2025-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-12-31",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2026-01-15",
+    "nominalDate": "2026-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-12-29",
+    "nominalDate": "2025-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2025-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2025-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-25",
+     "name": "Christmas Day",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-30",
+     "name": "Rizal Day",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 3,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2025-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-12-31",
+   "daysLeft": 5,
+   "nextPayday": {
+    "actualDate": "2026-01-05",
+    "nominalDate": "2026-01-05",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-12-19",
+    "nominalDate": "2025-12-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2025-12-20"
+     }
+    ]
+   },
+   "progress": 0.7058823529411765,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-25",
+     "name": "Christmas Day",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-30",
+     "name": "Rizal Day",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 3,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2025-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-12-31",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2026-01-15",
+    "nominalDate": "2026-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-12-29",
+    "nominalDate": "2026-01-01",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+     },
+     {
+      "kind": "holiday",
+      "date": "2025-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2025-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-25",
+     "name": "Christmas Day",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-30",
+     "name": "Rizal Day",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 3,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2025-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2025-12-31",
+   "daysLeft": 29,
+   "nextPayday": {
+    "actualDate": "2026-01-29",
+    "nominalDate": "2026-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-12-29",
+    "nominalDate": "2025-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.06451612903225806,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2025-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-25",
+     "name": "Christmas Day",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-30",
+     "name": "Rizal Day",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2025-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 3,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-01-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-01-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-01-15",
+    "nominalDate": "2026-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2025-12-29",
+    "nominalDate": "2025-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2025-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2025-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-01-01",
+     "name": "New Year's Day",
+     "weekday": 4,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-13",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-02-13",
+    "nominalDate": "2026-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-14"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-01-30",
+    "nominalDate": "2026-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-01-31"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-13",
+   "daysLeft": 7,
+   "nextPayday": {
+    "actualDate": "2026-02-20",
+    "nominalDate": "2026-02-20",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-02-05",
+    "nominalDate": "2026-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 0.5333333333333333,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-13",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-02-13",
+    "nominalDate": "2026-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-14"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-01-30",
+    "nominalDate": "2026-02-01",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-01"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-01-31"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-13",
+   "daysLeft": 14,
+   "nextPayday": {
+    "actualDate": "2026-02-27",
+    "nominalDate": "2026-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-02-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-01-30",
+    "nominalDate": "2026-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-01-31"
+     }
+    ]
+   },
+   "progress": 0.5,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-02-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-15",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-02-27",
+    "nominalDate": "2026-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-02-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-02-13",
+    "nominalDate": "2026-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-14"
+     }
+    ]
+   },
+   "progress": 0.14285714285714285,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-02-17",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-17",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2026-02-27",
+    "nominalDate": "2026-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-02-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-02-13",
+    "nominalDate": "2026-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-14"
+     }
+    ]
+   },
+   "progress": 0.2857142857142857,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "today"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-02-17",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-17",
+   "daysLeft": 3,
+   "nextPayday": {
+    "actualDate": "2026-02-20",
+    "nominalDate": "2026-02-20",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-02-05",
+    "nominalDate": "2026-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 0.8,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "today"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-02-17",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-17",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2026-02-27",
+    "nominalDate": "2026-03-01",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-03-01"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-02-13",
+    "nominalDate": "2026-02-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-02-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-02-14"
+     }
+    ]
+   },
+   "progress": 0.2857142857142857,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "today"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-02-17",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-02-17",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2026-02-27",
+    "nominalDate": "2026-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-02-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-01-30",
+    "nominalDate": "2026-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-01-31"
+     }
+    ]
+   },
+   "progress": 0.6428571428571429,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-02-17",
+     "name": "Chinese New Year",
+     "weekday": 2,
+     "state": "today"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-03-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-03-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-13",
+    "nominalDate": "2026-03-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-03-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-03-14"
+     }
+    ]
+   },
+   "progress": 0.1111111111111111,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-04-02",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-02",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2026-04-15",
+    "nominalDate": "2026-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.13333333333333333,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-04-02",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-02",
+   "daysLeft": 18,
+   "nextPayday": {
+    "actualDate": "2026-04-20",
+    "nominalDate": "2026-04-20",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-04-01",
+    "nominalDate": "2026-04-05",
+    "wasAdjusted": true,
+    "actualWeekday": 3,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-04-05"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-04-04"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-04-03",
+      "name": "Good Friday"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-04-02",
+      "name": "Maundy Thursday"
+     }
+    ]
+   },
+   "progress": 0.05263157894736842,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-04-02",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-02",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2026-04-15",
+    "nominalDate": "2026-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-04-01",
+    "nominalDate": "2026-04-01",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-04-02",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-02",
+   "daysLeft": 27,
+   "nextPayday": {
+    "actualDate": "2026-04-29",
+    "nominalDate": "2026-04-29",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.06896551724137931,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-04-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-04-15",
+    "nominalDate": "2026-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.2,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-04-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-03",
+   "daysLeft": 17,
+   "nextPayday": {
+    "actualDate": "2026-04-20",
+    "nominalDate": "2026-04-20",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-04-01",
+    "nominalDate": "2026-04-05",
+    "wasAdjusted": true,
+    "actualWeekday": 3,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-04-05"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-04-04"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-04-03",
+      "name": "Good Friday"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-04-02",
+      "name": "Maundy Thursday"
+     }
+    ]
+   },
+   "progress": 0.10526315789473684,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-04-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-04-15",
+    "nominalDate": "2026-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-04-01",
+    "nominalDate": "2026-04-01",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 0.14285714285714285,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-04-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-03",
+   "daysLeft": 26,
+   "nextPayday": {
+    "actualDate": "2026-04-29",
+    "nominalDate": "2026-04-29",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.10344827586206896,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-04-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-04-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-04-15",
+    "nominalDate": "2026-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-03-31",
+    "nominalDate": "2026-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-04-02",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-04",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2026-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 4,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-05-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-05-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-05-15",
+    "nominalDate": "2026-05-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-04-30",
+    "nominalDate": "2026-04-30",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-05-01",
+     "name": "Labor Day",
+     "weekday": 5,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-06-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-06-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-06-15",
+    "nominalDate": "2026-06-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-05-29",
+    "nominalDate": "2026-05-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-05-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-05-30"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-06-12",
+     "name": "Independence Day",
+     "weekday": 5,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-07-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-07-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-07-15",
+    "nominalDate": "2026-07-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-06-30",
+    "nominalDate": "2026-06-30",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-08-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-08-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2026-08-28",
+    "nominalDate": "2026-08-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-08-31",
+      "name": "National Heroes Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-08-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-08-29"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-08-14",
+    "nominalDate": "2026-08-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-08-15"
+     }
+    ]
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-08-21",
+     "name": "Ninoy Aquino Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-08-31",
+     "name": "National Heroes Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-09-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-09-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-09-15",
+    "nominalDate": "2026-09-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-08-28",
+    "nominalDate": "2026-08-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-08-31",
+      "name": "National Heroes Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-08-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-08-29"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-10-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-10-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-10-15",
+    "nominalDate": "2026-10-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-09-30",
+    "nominalDate": "2026-09-30",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-11-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-11-15",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-11-30",
+      "name": "Bonifacio Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-13",
+    "nominalDate": "2026-11-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-14"
+     }
+    ]
+   },
+   "progress": 0.14285714285714285,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-11-01",
+     "name": "All Saints' Day",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2026-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-11-27",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-11-27",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-11-30",
+      "name": "Bonifacio Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-13",
+    "nominalDate": "2026-11-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-14"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-11-01",
+     "name": "All Saints' Day",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2026-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-11-27",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-11-27",
+   "daysLeft": 7,
+   "nextPayday": {
+    "actualDate": "2026-12-04",
+    "nominalDate": "2026-12-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-12-05"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-20",
+    "nominalDate": "2026-11-20",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.5,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-11-01",
+     "name": "All Saints' Day",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2026-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-11-27",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-11-27",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2026-12-01",
+    "nominalDate": "2026-12-01",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-13",
+    "nominalDate": "2026-11-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-14"
+     }
+    ]
+   },
+   "progress": 0.7777777777777778,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-11-01",
+     "name": "All Saints' Day",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2026-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-11-27",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-11-27",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-29",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-10-30",
+    "nominalDate": "2026-10-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-11-01",
+     "name": "All Saints' Day",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2026-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-12-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-11-30",
+      "name": "Bonifacio Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.3333333333333333,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-12-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 1,
+   "nextPayday": {
+    "actualDate": "2026-12-04",
+    "nominalDate": "2026-12-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-12-05"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-20",
+    "nominalDate": "2026-11-20",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.9285714285714286,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-12-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-01",
+    "nominalDate": "2026-12-01",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.14285714285714285,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-12-03",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 26,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-29",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.1875,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-11-30",
+      "name": "Bonifacio Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-15",
+   "daysLeft": 3,
+   "nextPayday": {
+    "actualDate": "2026-12-18",
+    "nominalDate": "2026-12-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-12-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-04",
+    "nominalDate": "2026-12-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-12-05"
+     }
+    ]
+   },
+   "progress": 0.7857142857142857,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-01",
+    "nominalDate": "2026-12-01",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-15",
+   "daysLeft": 14,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-29",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.5625,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-12-25",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-25",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 2,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.7142857142857143,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-12-25",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-25",
+   "daysLeft": 11,
+   "nextPayday": {
+    "actualDate": "2027-01-05",
+    "nominalDate": "2027-01-05",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-18",
+    "nominalDate": "2026-12-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-12-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   "progress": 0.3888888888888889,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-12-25",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-25",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2027-01-01",
+    "wasAdjusted": true,
+    "actualWeekday": 2,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.7142857142857143,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-12-25",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2026-12-25",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-29",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.875,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "past"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "today"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-01-01",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-01-01",
+   "daysLeft": 14,
+   "nextPayday": {
+    "actualDate": "2027-01-15",
+    "nominalDate": "2027-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 2,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 0.17647058823529413,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "weekday": 5,
+     "state": "today"
+    }
+   ],
+   "season": "newYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2027-01-01",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-01-01",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2027-01-05",
+    "nominalDate": "2027-01-05",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-18",
+    "nominalDate": "2026-12-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-12-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   "progress": 0.7777777777777778,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "weekday": 5,
+     "state": "today"
+    }
+   ],
+   "season": "newYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2027-01-01",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-01-01",
+   "daysLeft": 14,
+   "nextPayday": {
+    "actualDate": "2027-01-15",
+    "nominalDate": "2027-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2027-01-01",
+    "wasAdjusted": true,
+    "actualWeekday": 2,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 0.17647058823529413,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "weekday": 5,
+     "state": "today"
+    }
+   ],
+   "season": "newYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2027-01-01",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-01-01",
+   "daysLeft": 28,
+   "nextPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.0967741935483871,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "weekday": 5,
+     "state": "today"
+    }
+   ],
+   "season": "newYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-01-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-01-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-01-15",
+    "nominalDate": "2027-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 2,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "holiday",
+      "date": "2026-12-30",
+      "name": "Rizal Day"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-01-01",
+     "name": "New Year's Day",
+     "weekday": 5,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-02-05",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-01-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-01-30"
+     }
+    ]
+   },
+   "progress": 0.4117647058823529,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2027-02-05",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-02-05",
+    "nominalDate": "2027-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-20",
+    "nominalDate": "2027-01-20",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2027-02-05",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-02-01",
+    "nominalDate": "2027-02-01",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.2857142857142857,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2027-02-05",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 21,
+   "nextPayday": {
+    "actualDate": "2027-02-26",
+    "nominalDate": "2027-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-02-28"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-02-27"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.25,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-02-06",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-06",
+   "daysLeft": 9,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-01-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-01-30"
+     }
+    ]
+   },
+   "progress": 0.47058823529411764,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2027-02-06",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-06",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2027-02-19",
+    "nominalDate": "2027-02-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2027-02-20"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-02-05",
+    "nominalDate": "2027-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2027-02-06",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-06",
+   "daysLeft": 9,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-02-01",
+    "nominalDate": "2027-02-01",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.35714285714285715,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2027-02-06",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-06",
+   "daysLeft": 20,
+   "nextPayday": {
+    "actualDate": "2027-02-26",
+    "nominalDate": "2027-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-02-28"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-02-27"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.2857142857142857,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-02-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-02-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-01-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-01-30"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-03-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-03-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-03-15",
+    "nominalDate": "2027-03-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-02-26",
+    "nominalDate": "2027-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-02-28"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-02-27"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-03-25",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2027-03-27",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-04-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-04-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-04-15",
+    "nominalDate": "2027-04-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-03-31",
+    "nominalDate": "2027-03-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 5,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-05-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-05-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2027-05-31",
+    "nominalDate": "2027-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-05-14",
+    "nominalDate": "2027-05-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2027-05-15"
+     }
+    ]
+   },
+   "progress": 0.058823529411764705,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-05-01",
+     "name": "Labor Day",
+     "weekday": 6,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-06-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-06-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-06-15",
+    "nominalDate": "2027-06-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-05-31",
+    "nominalDate": "2027-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-06-12",
+     "name": "Independence Day",
+     "weekday": 6,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-07-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-07-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-07-15",
+    "nominalDate": "2027-07-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-06-30",
+    "nominalDate": "2027-06-30",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-08-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-08-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2027-08-31",
+    "nominalDate": "2027-08-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-08-13",
+    "nominalDate": "2027-08-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-08-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-08-14"
+     }
+    ]
+   },
+   "progress": 0.1111111111111111,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-08-21",
+     "name": "Ninoy Aquino Day",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2027-08-30",
+     "name": "National Heroes Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-09-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-09-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-09-15",
+    "nominalDate": "2027-09-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-08-31",
+    "nominalDate": "2027-08-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-10-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-10-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-10-15",
+    "nominalDate": "2027-10-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-09-30",
+    "nominalDate": "2027-09-30",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-11-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-11-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-11-15",
+    "nominalDate": "2027-11-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-10-29",
+    "nominalDate": "2027-10-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-10-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-10-30"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-11-01",
+     "name": "All Saints' Day",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2027-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2027-12-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-12-15",
+    "nominalDate": "2027-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-11-29",
+    "nominalDate": "2027-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2027-11-30",
+      "name": "Bonifacio Day"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2027-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 3,
+     "state": "past"
+    },
+    {
+     "date": "2027-12-25",
+     "name": "Christmas Day",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2027-12-30",
+     "name": "Rizal Day",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2027-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 5,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-01-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-01-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2028-01-31",
+    "nominalDate": "2028-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-01-14",
+    "nominalDate": "2028-01-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2028-01-15"
+     }
+    ]
+   },
+   "progress": 0.058823529411764705,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-01-01",
+     "name": "New Year's Day",
+     "weekday": 6,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-02-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-02-15",
+    "nominalDate": "2028-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-01-31",
+    "nominalDate": "2028-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-02-28",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-28",
+   "daysLeft": 1,
+   "nextPayday": {
+    "actualDate": "2028-02-29",
+    "nominalDate": "2028-02-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-15",
+    "nominalDate": "2028-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.9285714285714286,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2028-02-28",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-28",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2028-03-03",
+    "nominalDate": "2028-03-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-03-05"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-03-04"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-18",
+    "nominalDate": "2028-02-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-02-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-02-19"
+     }
+    ]
+   },
+   "progress": 0.7142857142857143,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2028-02-28",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-28",
+   "daysLeft": 2,
+   "nextPayday": {
+    "actualDate": "2028-03-01",
+    "nominalDate": "2028-03-01",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-15",
+    "nominalDate": "2028-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.8666666666666667,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2028-02-28",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-28",
+   "daysLeft": 1,
+   "nextPayday": {
+    "actualDate": "2028-02-29",
+    "nominalDate": "2028-02-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-01-31",
+    "nominalDate": "2028-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.9655172413793104,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-02-29",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-29",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-02-29",
+    "nominalDate": "2028-02-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-15",
+    "nominalDate": "2028-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2028-02-29",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-29",
+   "daysLeft": 3,
+   "nextPayday": {
+    "actualDate": "2028-03-03",
+    "nominalDate": "2028-03-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-03-05"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-03-04"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-18",
+    "nominalDate": "2028-02-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-02-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-02-19"
+     }
+    ]
+   },
+   "progress": 0.7857142857142857,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2028-02-29",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-29",
+   "daysLeft": 1,
+   "nextPayday": {
+    "actualDate": "2028-03-01",
+    "nominalDate": "2028-03-01",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-15",
+    "nominalDate": "2028-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.9333333333333333,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2028-02-29",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-02-29",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-02-29",
+    "nominalDate": "2028-02-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-01-31",
+    "nominalDate": "2028-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-03-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-03-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-03-15",
+    "nominalDate": "2028-03-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-02-29",
+    "nominalDate": "2028-02-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-04-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-04-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2028-04-28",
+    "nominalDate": "2028-04-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-04-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-04-29"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2028-04-12",
+    "nominalDate": "2028-04-15",
+    "wasAdjusted": true,
+    "actualWeekday": 3,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2028-04-15"
+     },
+     {
+      "kind": "holiday",
+      "date": "2028-04-14",
+      "name": "Good Friday"
+     },
+     {
+      "kind": "holiday",
+      "date": "2028-04-13",
+      "name": "Maundy Thursday"
+     }
+    ]
+   },
+   "progress": 0.1875,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 7,
+     "state": "past"
+    },
+    {
+     "date": "2028-04-13",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2028-04-14",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-04-15",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "today"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-05-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-05-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-05-15",
+    "nominalDate": "2028-05-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-04-28",
+    "nominalDate": "2028-04-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-04-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-04-29"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-05-01",
+     "name": "Labor Day",
+     "weekday": 1,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-06-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-06-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-06-15",
+    "nominalDate": "2028-06-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-05-31",
+    "nominalDate": "2028-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-06-12",
+     "name": "Independence Day",
+     "weekday": 1,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-07-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-07-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2028-07-31",
+    "nominalDate": "2028-07-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-07-14",
+    "nominalDate": "2028-07-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2028-07-15"
+     }
+    ]
+   },
+   "progress": 0.058823529411764705,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-08-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-08-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-08-15",
+    "nominalDate": "2028-08-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-07-31",
+    "nominalDate": "2028-07-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-08-21",
+     "name": "Ninoy Aquino Day",
+     "weekday": 1,
+     "state": "upcoming"
+    },
+    {
+     "date": "2028-08-28",
+     "name": "National Heroes Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-09-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-09-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-09-15",
+    "nominalDate": "2028-09-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-08-31",
+    "nominalDate": "2028-08-31",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-10-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-10-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2028-10-31",
+    "nominalDate": "2028-10-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-10-13",
+    "nominalDate": "2028-10-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-10-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-10-14"
+     }
+    ]
+   },
+   "progress": 0.1111111111111111,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-11-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-11-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-11-15",
+    "nominalDate": "2028-11-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-10-31",
+    "nominalDate": "2028-10-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-11-01",
+     "name": "All Saints' Day",
+     "weekday": 3,
+     "state": "past"
+    },
+    {
+     "date": "2028-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-12-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2028-12-15",
+    "nominalDate": "2028-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-11-29",
+    "nominalDate": "2028-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 3,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2028-11-30",
+      "name": "Bonifacio Day"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "weekday": 1,
+     "state": "upcoming"
+    },
+    {
+     "date": "2028-12-30",
+     "name": "Rizal Day",
+     "weekday": 6,
+     "state": "upcoming"
+    },
+    {
+     "date": "2028-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 7,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2028-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-12-31",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2029-01-15",
+    "nominalDate": "2029-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-12-29",
+    "nominalDate": "2028-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-12-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-12-30"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-30",
+     "name": "Rizal Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 7,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2028-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-12-31",
+   "daysLeft": 5,
+   "nextPayday": {
+    "actualDate": "2029-01-05",
+    "nominalDate": "2029-01-05",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-12-20",
+    "nominalDate": "2028-12-20",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 0.6875,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-30",
+     "name": "Rizal Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 7,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2028-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-12-31",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2029-01-15",
+    "nominalDate": "2029-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-12-29",
+    "nominalDate": "2029-01-01",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2029-01-01",
+      "name": "New Year's Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2028-12-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-12-30"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-30",
+     "name": "Rizal Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 7,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2028-12-31",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2028-12-31",
+   "daysLeft": 29,
+   "nextPayday": {
+    "actualDate": "2029-01-29",
+    "nominalDate": "2029-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-12-29",
+    "nominalDate": "2028-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.06451612903225806,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2028-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 5,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-25",
+     "name": "Christmas Day",
+     "weekday": 1,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-30",
+     "name": "Rizal Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2028-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 7,
+     "state": "today"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-01-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-01-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-01-15",
+    "nominalDate": "2029-01-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2028-12-29",
+    "nominalDate": "2028-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2028-12-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2028-12-30"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-01-01",
+     "name": "New Year's Day",
+     "weekday": 1,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-02-13",
+   "daysLeft": 2,
+   "nextPayday": {
+    "actualDate": "2029-02-15",
+    "nominalDate": "2029-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-01-31",
+    "nominalDate": "2029-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 0.8666666666666667,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2029-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-02-13",
+   "daysLeft": 7,
+   "nextPayday": {
+    "actualDate": "2029-02-20",
+    "nominalDate": "2029-02-20",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-02-05",
+    "nominalDate": "2029-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.5333333333333333,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2029-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-02-13",
+   "daysLeft": 2,
+   "nextPayday": {
+    "actualDate": "2029-02-15",
+    "nominalDate": "2029-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-02-01",
+    "nominalDate": "2029-02-01",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 0.8571428571428571,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2029-02-13",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-02-13",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2029-02-28",
+    "nominalDate": "2029-02-28",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-01-31",
+    "nominalDate": "2029-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 0.4642857142857143,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": "valentines"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-02-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-02-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-02-15",
+    "nominalDate": "2029-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-01-31",
+    "nominalDate": "2029-01-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-03-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-03-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-03-15",
+    "nominalDate": "2029-03-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-02-28",
+    "nominalDate": "2029-02-28",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-03-29",
+     "name": "Maundy Thursday",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2029-03-30",
+     "name": "Good Friday",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2029-03-31",
+     "name": "Black Saturday",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-04-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-04-15",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2029-04-30",
+    "nominalDate": "2029-04-30",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-04-13",
+    "nominalDate": "2029-04-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2029-04-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2029-04-14"
+     }
+    ]
+   },
+   "progress": 0.11764705882352941,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-04-09",
+     "name": "Araw ng Kagitingan",
+     "weekday": 1,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-05-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-05-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-05-15",
+    "nominalDate": "2029-05-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-04-30",
+    "nominalDate": "2029-04-30",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-05-01",
+     "name": "Labor Day",
+     "weekday": 2,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-06-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-06-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-06-15",
+    "nominalDate": "2029-06-15",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-05-31",
+    "nominalDate": "2029-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-06-12",
+     "name": "Independence Day",
+     "weekday": 2,
+     "state": "past"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-07-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-07-15",
+   "daysLeft": 16,
+   "nextPayday": {
+    "actualDate": "2029-07-31",
+    "nominalDate": "2029-07-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-07-13",
+    "nominalDate": "2029-07-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2029-07-15"
+     },
+     {
+      "kind": "saturday",
+      "date": "2029-07-14"
+     }
+    ]
+   },
+   "progress": 0.1111111111111111,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-08-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-08-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-08-15",
+    "nominalDate": "2029-08-15",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-07-31",
+    "nominalDate": "2029-07-31",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-08-21",
+     "name": "Ninoy Aquino Day",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2029-08-27",
+     "name": "National Heroes Day",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-09-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-09-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2029-09-28",
+    "nominalDate": "2029-09-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2029-09-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2029-09-29"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2029-09-14",
+    "nominalDate": "2029-09-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2029-09-15"
+     }
+    ]
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-10-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-10-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-10-15",
+    "nominalDate": "2029-10-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-09-28",
+    "nominalDate": "2029-09-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2029-09-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2029-09-29"
+     }
+    ]
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-11-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-11-15",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2029-11-15",
+    "nominalDate": "2029-11-15",
+    "wasAdjusted": false,
+    "actualWeekday": 4,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2029-10-31",
+    "nominalDate": "2029-10-31",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": true,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-11-01",
+     "name": "All Saints' Day",
+     "weekday": 4,
+     "state": "past"
+    },
+    {
+     "date": "2029-11-30",
+     "name": "Bonifacio Day",
+     "weekday": 5,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2029-12-15",
+  "remote": false,
+  "verified": false,
+  "info": {
+   "today": "2029-12-15",
+   "daysLeft": 13,
+   "nextPayday": {
+    "actualDate": "2029-12-28",
+    "nominalDate": "2029-12-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2029-12-31",
+      "name": "Last Day of the Year"
+     },
+     {
+      "kind": "sunday",
+      "date": "2029-12-30"
+     },
+     {
+      "kind": "saturday",
+      "date": "2029-12-29"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2029-12-14",
+    "nominalDate": "2029-12-15",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2029-12-15"
+     }
+    ]
+   },
+   "progress": 0.07142857142857142,
+   "holidayDataMissingForYear": true,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2026-11-26",
+   "holidayListSource": "embedded",
+   "monthHolidays": [
+    {
+     "date": "2029-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2029-12-25",
+     "name": "Christmas Day",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2029-12-30",
+     "name": "Rizal Day",
+     "weekday": 7,
+     "state": "upcoming"
+    },
+    {
+     "date": "2029-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 1,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2026-12-03",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-30",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2026-11-30",
+      "name": "Bonifacio Day"
+     },
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.3333333333333333,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2026-12-03",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 1,
+   "nextPayday": {
+    "actualDate": "2026-12-04",
+    "nominalDate": "2026-12-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2026-12-05"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-20",
+    "nominalDate": "2026-11-20",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.9285714285714286,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2026-12-03",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 12,
+   "nextPayday": {
+    "actualDate": "2026-12-15",
+    "nominalDate": "2026-12-15",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-12-01",
+    "nominalDate": "2026-12-01",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 0.14285714285714285,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2026-12-03",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2026-12-03",
+   "daysLeft": 26,
+   "nextPayday": {
+    "actualDate": "2026-12-29",
+    "nominalDate": "2026-12-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2026-11-27",
+    "nominalDate": "2026-11-29",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2026-11-29"
+     },
+     {
+      "kind": "saturday",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "progress": 0.1875,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2026-12-08",
+     "name": "Feast of the Immaculate Conception",
+     "weekday": 2,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-24",
+     "name": "Christmas Eve",
+     "weekday": 4,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-25",
+     "name": "Christmas Day",
+     "weekday": 5,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-30",
+     "name": "Rizal Day",
+     "weekday": 3,
+     "state": "upcoming"
+    },
+    {
+     "date": "2026-12-31",
+     "name": "Last Day of the Year",
+     "weekday": 4,
+     "state": "upcoming"
+    }
+   ],
+   "season": "christmas"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-02-05",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-31",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-01-31"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-01-30"
+     }
+    ]
+   },
+   "progress": 0.4117647058823529,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-02-06",
+     "name": "Chinese New Year",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2027-02-05",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-02-05",
+    "nominalDate": "2027-02-05",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-20",
+    "nominalDate": "2027-01-20",
+    "wasAdjusted": false,
+    "actualWeekday": 3,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-02-06",
+     "name": "Chinese New Year",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2027-02-05",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 10,
+   "nextPayday": {
+    "actualDate": "2027-02-15",
+    "nominalDate": "2027-02-15",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-02-01",
+    "nominalDate": "2027-02-01",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.2857142857142857,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-02-06",
+     "name": "Chinese New Year",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2027-02-05",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-02-05",
+   "daysLeft": 21,
+   "nextPayday": {
+    "actualDate": "2027-02-26",
+    "nominalDate": "2027-02-28",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-02-28"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-02-27"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-01-29",
+    "nominalDate": "2027-01-29",
+    "wasAdjusted": false,
+    "actualWeekday": 5,
+    "reasons": []
+   },
+   "progress": 0.25,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-02-06",
+     "name": "Chinese New Year",
+     "weekday": 6,
+     "state": "upcoming"
+    }
+   ],
+   "season": "chineseNewYear"
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 15,
+   "secondDay": 31
+  },
+  "today": "2027-06-14",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-06-14",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-06-14",
+    "nominalDate": "2027-06-15",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2027-06-15",
+      "name": "Test Holiday"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-05-31",
+    "nominalDate": "2027-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-06-12",
+     "name": "Independence Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2027-06-15",
+     "name": "Test Holiday",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 5,
+   "secondDay": 20
+  },
+  "today": "2027-06-14",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-06-14",
+   "daysLeft": 4,
+   "nextPayday": {
+    "actualDate": "2027-06-18",
+    "nominalDate": "2027-06-20",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "sunday",
+      "date": "2027-06-20"
+     },
+     {
+      "kind": "saturday",
+      "date": "2027-06-19"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-06-04",
+    "nominalDate": "2027-06-05",
+    "wasAdjusted": true,
+    "actualWeekday": 5,
+    "reasons": [
+     {
+      "kind": "saturday",
+      "date": "2027-06-05"
+     }
+    ]
+   },
+   "progress": 0.7142857142857143,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-06-12",
+     "name": "Independence Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2027-06-15",
+     "name": "Test Holiday",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 1,
+   "secondDay": 15
+  },
+  "today": "2027-06-14",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-06-14",
+   "daysLeft": 0,
+   "nextPayday": {
+    "actualDate": "2027-06-14",
+    "nominalDate": "2027-06-15",
+    "wasAdjusted": true,
+    "actualWeekday": 1,
+    "reasons": [
+     {
+      "kind": "holiday",
+      "date": "2027-06-15",
+      "name": "Test Holiday"
+     }
+    ]
+   },
+   "previousPayday": {
+    "actualDate": "2027-06-01",
+    "nominalDate": "2027-06-01",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "progress": 1,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-06-12",
+     "name": "Independence Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2027-06-15",
+     "name": "Test Holiday",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ },
+ {
+  "schedule": {
+   "firstDay": 29,
+   "secondDay": 31
+  },
+  "today": "2027-06-14",
+  "remote": true,
+  "verified": true,
+  "info": {
+   "today": "2027-06-14",
+   "daysLeft": 15,
+   "nextPayday": {
+    "actualDate": "2027-06-29",
+    "nominalDate": "2027-06-29",
+    "wasAdjusted": false,
+    "actualWeekday": 2,
+    "reasons": []
+   },
+   "previousPayday": {
+    "actualDate": "2027-05-31",
+    "nominalDate": "2027-05-31",
+    "wasAdjusted": false,
+    "actualWeekday": 1,
+    "reasons": []
+   },
+   "progress": 0.4827586206896552,
+   "holidayDataMissingForYear": false,
+   "holidayListMayBeOutdated": false,
+   "holidayListUpdated": "2099-01-01",
+   "holidayListSource": "remote",
+   "monthHolidays": [
+    {
+     "date": "2027-06-12",
+     "name": "Independence Day",
+     "weekday": 6,
+     "state": "past"
+    },
+    {
+     "date": "2027-06-15",
+     "name": "Test Holiday",
+     "weekday": 2,
+     "state": "upcoming"
+    }
+   ],
+   "season": null
+  }
+ }
+]

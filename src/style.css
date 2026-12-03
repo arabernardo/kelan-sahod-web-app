@@ -1,0 +1,504 @@
+/* Kelan Sahod web app: one accent (money green). Light + dark: the theme store sets data-mode
+   (the user's choice, or the device's) and data-theme (the seasonal theme) on the page root.
+   Our own variables come first; the Vant variables below map onto them, so every Vant
+   component follows the same colors. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #e8efe9;
+  --surface: #f6f9f6;
+  --ink: #10261a;
+  --muted: #475f51;
+  --line: #bfd0c4;
+  --faded: #5a6e61;
+
+  --accent: #0e6b3e;
+  --on-accent: #f2faf4;
+
+  --hero: #0b5a33;
+  --on-hero: #f2faf4;
+  --on-hero-muted: #bfe3cb;
+
+  --danger: #9b2318;
+
+  --radius-lg: 28px;
+
+  --font: ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI Variable Display', 'Segoe UI', system-ui,
+    -apple-system, sans-serif;
+}
+
+:root[data-mode='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b1510;
+  --surface: #14231b;
+  --ink: #e5f1e8;
+  --muted: #9db6a5;
+  --line: #294034;
+  --faded: #7f9988;
+
+  --accent: #5ccb8b;
+  --on-accent: #06200f;
+
+  --hero: #0e5a34;
+
+  --danger: #ff8f84;
+}
+
+/* Vant reads these. They sit on :root and resolve the variables above, so a theme change above
+   changes Vant too. */
+:root,
+:root.van-theme-dark {
+  --van-primary-color: var(--accent);
+  --van-success-color: var(--accent);
+  --van-danger-color: var(--danger);
+  --van-background: var(--bg);
+  --van-background-2: var(--surface);
+  --van-text-color: var(--ink);
+  --van-text-color-2: var(--muted);
+  --van-text-color-3: var(--muted);
+  --van-border-color: var(--line);
+  --van-active-color: color-mix(in srgb, var(--ink) 8%, transparent);
+  --van-cell-group-title-color: var(--muted);
+  --van-cell-label-color: var(--muted);
+  --van-button-primary-color: var(--on-accent);
+  --van-button-primary-background: var(--accent);
+  --van-button-primary-border-color: var(--accent);
+  --van-button-default-background: transparent;
+  --van-button-default-color: var(--ink);
+  --van-button-default-border-color: var(--line);
+  --van-progress-background: var(--line);
+  --van-progress-color: var(--accent);
+  --van-tag-primary-color: var(--accent);
+  --van-radio-checked-icon-color: var(--accent);
+  --van-switch-on-background: var(--accent);
+  --van-font-family: var(--font);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100dvh;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- layout (phone first, two columns on wide screens) ---------- */
+
+.shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 1040px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: clamp(16px, 5vw, 28px);
+  padding-bottom: max(clamp(16px, 5vw, 28px), env(safe-area-inset-bottom));
+}
+
+.shell .van-cell-group--inset {
+  margin: 0;
+}
+
+.lede {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: auto;
+  text-align: center;
+}
+
+.error__message {
+  margin: 0;
+  color: var(--danger);
+  font-weight: 700;
+}
+
+/* ---------- setup ---------- */
+
+.setup,
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 560px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.setup__title,
+.settings__title {
+  margin: 8px 0 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.setup__actions,
+.settings__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.custom__note {
+  margin: 0;
+  padding: 8px 16px 14px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.feedback__error {
+  margin: 8px 0 0;
+  color: var(--danger);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* ---------- home ---------- */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home__main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home__side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+@media (min-width: 760px) {
+  .home {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 36px;
+  }
+
+  .home__main {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .home__side {
+    flex: 1;
+  }
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 26px 24px 22px;
+  border-radius: var(--radius-lg);
+  background-color: var(--hero);
+  /* Fine concentric rings from two corners, like the security print on a banknote */
+  background-image:
+    repeating-radial-gradient(circle at 100% 0%, transparent 0 11px, rgba(255, 255, 255, 0.08) 11px 12px),
+    repeating-radial-gradient(circle at 0% 100%, transparent 0 15px, rgba(255, 255, 255, 0.06) 15px 16px);
+  color: var(--on-hero);
+}
+
+.hero__number {
+  margin: 0;
+  font-size: clamp(6.5rem, 38vw, 10.5rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero--payday {
+  display: flex;
+  align-items: center;
+  min-height: 10rem;
+}
+
+.hero__payday {
+  margin: 0;
+  font-size: clamp(3.4rem, 11vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.hero__unit {
+  margin: 8px 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.hero__date {
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 2px dashed rgba(255, 255, 255, 0.35);
+  color: var(--on-hero-muted);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.note {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 4px solid var(--accent);
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.message {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+
+.progress__legend {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Finished holidays: italic and greyed out */
+.holiday--past {
+  color: var(--faded);
+  font-style: italic;
+}
+
+.holiday--past .van-cell__label {
+  color: inherit;
+}
+
+.holiday--today .van-cell__title {
+  font-weight: 800;
+}
+
+.hints {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.hint--quiet {
+  font-size: 0.82rem;
+}
+
+.home__actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: auto;
+}
+
+/* ---------- payday burst (CSS only) ---------- */
+
+.confetti {
+  position: absolute;
+  top: 130px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.confetti__piece {
+  position: absolute;
+  font-size: 1.6rem;
+  opacity: 0;
+  animation: burst 1.6s cubic-bezier(0.2, 0.7, 0.3, 1) var(--delay) 1 both;
+}
+
+@keyframes burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0) scale(0.4);
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1);
+  }
+}
+
+
+/* ---------- festive theme (Dec 1 to Jan 6; Rust decides, Settings can switch it off) ---------- */
+
+:root[data-theme='christmas'],
+:root[data-theme='newYear'] {
+  --bg: #f2ebe3;
+  --surface: #fbf6f0;
+  --line: #dac9bb;
+  --hero: #a3202b;
+  --on-hero: #fff6ee;
+  --on-hero-muted: #ffd9d2;
+  --flake: #6d9fc4;
+}
+
+:root[data-mode='dark'][data-theme='christmas'],
+:root[data-mode='dark'][data-theme='newYear'] {
+  --bg: #0d1712;
+  --surface: #16251c;
+  --line: #2d4437;
+  --hero: #8f1b27;
+  --flake: #ffffff;
+}
+
+/* Chinese New Year: red and gold */
+:root[data-theme='chineseNewYear'] {
+  --bg: #f7ecd9;
+  --surface: #fcf5e8;
+  --line: #e2cfa8;
+  --accent: #8a5a00;
+  --on-accent: #fff6e0;
+  --hero: #b4151b;
+  --on-hero: #ffe9a8;
+  --on-hero-muted: #ffd0a0;
+  --flake: #d9a52b;
+}
+
+/* Valentine's: pink and rose */
+:root[data-theme='valentines'] {
+  --bg: #f8e8ee;
+  --surface: #fdf3f6;
+  --line: #e8c8d4;
+  --accent: #b0124f;
+  --on-accent: #fff0f5;
+  --hero: #c2185b;
+  --on-hero: #fff0f5;
+  --on-hero-muted: #ffe6ee;
+  --flake: #e0457b;
+}
+
+:root[data-mode='dark'][data-theme='chineseNewYear'] {
+  --bg: #1a0c0c;
+  --surface: #2a1414;
+  --line: #4a2a22;
+  --accent: #f0bc3c;
+  --on-accent: #2a1700;
+  --hero: #9c1218;
+  --flake: #f0bc3c;
+}
+
+:root[data-mode='dark'][data-theme='valentines'] {
+  --bg: #1a0d13;
+  --surface: #2a1520;
+  --line: #4a2838;
+  --accent: #ff8fb5;
+  --on-accent: #2a0a15;
+  --hero: #a5124a;
+  --flake: #ff9fc0;
+}
+
+.greeting {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+}
+
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snow__flake {
+  position: absolute;
+  top: -24px;
+  color: var(--flake, #fff);
+  line-height: 1;
+  user-select: none;
+  animation: snow-fall linear infinite;
+}
+
+@keyframes snow-fall {
+  from {
+    transform: translate3d(0, -24px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--drift), 55vh, 0) rotate(180deg);
+  }
+  to {
+    transform: translate3d(calc(var(--drift) * -1), 110vh, 0) rotate(360deg);
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .snow,
+  .confetti {
+    display: none;
+  }
+
+  .van-progress__portion {
+    transition: none;
+  }
+}
+
+.van-cell-group__title {
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
