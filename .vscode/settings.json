@@ -1,0 +1,43 @@
+{
+  // Teal accent so this window is easy to tell apart from the desktop kelan-sahod repo
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#0b4f4a",
+    "titleBar.activeForeground": "#f0fdfa",
+    "titleBar.inactiveBackground": "#0b4f4a99",
+    "titleBar.inactiveForeground": "#f0fdfa99",
+    "activityBar.background": "#0b4f4a",
+    "activityBar.foreground": "#f0fdfa",
+    "activityBar.inactiveForeground": "#a7e3d8",
+    "activityBarBadge.background": "#c8962a",
+    "activityBarBadge.foreground": "#1a1200",
+    "statusBar.background": "#0f766e",
+    "statusBar.foreground": "#f0fdfa",
+    "statusBar.debuggingBackground": "#c8962a",
+    "statusBar.debuggingForeground": "#1a1200",
+    "sash.hoverBorder": "#c8962a",
+    "tab.activeBorderTop": "#c8962a",
+    "focusBorder": "#4fd1c0"
+  },
+  "window.title": "${rootName}${separator}${activeEditorShort}",
+
+  // Code style: single quotes, no semicolons
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.singleQuote": true,
+  "prettier.semi": false,
+  "prettier.printWidth": 100,
+  "[vue]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "editor.tabSize": 2,
+
+  // Use the workspace TypeScript (Volar needs it)
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.preferences.quoteStyle": "single",
+
+  "files.exclude": { "dist": true },
+  "search.exclude": { "dist": true, "package-lock.json": true }
+}

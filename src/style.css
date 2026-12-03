@@ -6,19 +6,20 @@
 :root {
   color-scheme: light;
 
-  --bg: #e8efe9;
-  --surface: #f6f9f6;
-  --ink: #10261a;
-  --muted: #475f51;
-  --line: #bfd0c4;
-  --faded: #5a6e61;
+  --bg: #f1efe6;
+  --surface: #fbfaf4;
+  --ink: #0f2a27;
+  --muted: #4d6460;
+  --line: #d3d9cc;
+  --faded: #5f716d;
 
-  --accent: #0e6b3e;
-  --on-accent: #f2faf4;
+  --accent: #0f766e;
+  --on-accent: #f0fdfa;
+  --gold: #c8962a;
 
-  --hero: #0b5a33;
-  --on-hero: #f2faf4;
-  --on-hero-muted: #bfe3cb;
+  --hero: #0b4f4a;
+  --on-hero: #f0fdfa;
+  --on-hero-muted: #a7e3d8;
 
   --danger: #9b2318;
 
@@ -31,17 +32,18 @@
 :root[data-mode='dark'] {
   color-scheme: dark;
 
-  --bg: #0b1510;
-  --surface: #14231b;
-  --ink: #e5f1e8;
-  --muted: #9db6a5;
-  --line: #294034;
-  --faded: #7f9988;
+  --bg: #0a1615;
+  --surface: #12231f;
+  --ink: #e4f2ee;
+  --muted: #9ab7b0;
+  --line: #24403a;
+  --faded: #7d9a93;
 
-  --accent: #5ccb8b;
-  --on-accent: #06200f;
+  --accent: #4fd1c0;
+  --on-accent: #04201c;
+  --gold: #e3b44f;
 
-  --hero: #0e5a34;
+  --hero: #0b4f4a;
 
   --danger: #ff8f84;
 }
@@ -69,7 +71,7 @@
   --van-button-default-color: var(--ink);
   --van-button-default-border-color: var(--line);
   --van-progress-background: var(--line);
-  --van-progress-color: var(--accent);
+  --van-progress-color: linear-gradient(90deg, var(--accent), var(--gold));
   --van-tag-primary-color: var(--accent);
   --van-radio-checked-icon-color: var(--accent);
   --van-switch-on-background: var(--accent);
@@ -239,11 +241,24 @@ body {
   padding: 26px 24px 22px;
   border-radius: var(--radius-lg);
   background-color: var(--hero);
-  /* Fine concentric rings from two corners, like the security print on a banknote */
+  /* Web app look: a dotted "coin" grid and a gold edge, instead of the desktop's banknote rings */
   background-image:
-    repeating-radial-gradient(circle at 100% 0%, transparent 0 11px, rgba(255, 255, 255, 0.08) 11px 12px),
-    repeating-radial-gradient(circle at 0% 100%, transparent 0 15px, rgba(255, 255, 255, 0.06) 15px 16px);
+    radial-gradient(circle, rgba(255, 255, 255, 0.09) 1.5px, transparent 2px),
+    linear-gradient(180deg, color-mix(in srgb, var(--gold) 55%, transparent) 0 4px, transparent 4px);
+  background-size: 22px 22px, 100% 100%;
   color: var(--on-hero);
+}
+
+.hero::after {
+  content: '₱';
+  position: absolute;
+  right: -10px;
+  bottom: -46px;
+  color: rgba(255, 255, 255, 0.07);
+  font-size: 12rem;
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
 }
 
 .hero__number {
@@ -278,7 +293,7 @@ body {
 .hero__date {
   margin: 22px 0 0;
   padding-top: 16px;
-  border-top: 2px dashed rgba(255, 255, 255, 0.35);
+  border-top: 2px dotted color-mix(in srgb, var(--gold) 70%, transparent);
   color: var(--on-hero-muted);
   font-size: 1.15rem;
   font-weight: 600;
