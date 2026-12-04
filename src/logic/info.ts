@@ -10,6 +10,7 @@ import {
   resolve,
   usableRemote,
   type HolidayStatus,
+  type MovableFile,
 } from './holidays'
 import { paydayInfo, scheduleProblem } from './payday'
 
@@ -21,6 +22,8 @@ export type InfoInput = {
   downloadedJson?: string | null
   /** The downloaded list was confirmed against GitHub in the last day */
   verifiedRecently?: boolean
+  /** Replaces the built-in list. For tests only: the app always uses the built-in one. */
+  embedded?: MovableFile
 }
 
 /** Throws an Error with a readable message for a bad schedule or date. */
@@ -32,7 +35,7 @@ export function computePaydayInfo(input: InfoInput): PaydayInfo {
   if (today === null) throw new Error(`today must look like 2026-12-03, got "${input.today}"`)
 
   const downloaded = input.downloadedJson ? usableRemote(input.downloadedJson) : null
-  const { list, source } = resolve(embeddedMovable(), downloaded)
+  const { list, source } = resolve(input.embedded ?? embeddedMovable(), downloaded)
 
   // A payday can move across a year boundary, so load a few years around today.
   const year = yearOf(today)

@@ -1,11 +1,12 @@
-import { describe, expect, it, vi } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import golden from './fixtures/rust-golden.json'
 import frozen from './fixtures/holidays.frozen.json'
+import { parseMovable } from './holidays'
 import { computePaydayInfo } from './info'
 
 // The golden output was made with the holiday list as it was on 2026-11-26. Edits to the real
 // src/data/holidays.json must not break this test, so it runs against that frozen copy.
-vi.mock('../data/holidays.json', () => ({ default: frozen }))
+const EMBEDDED = parseMovable(JSON.stringify(frozen))
 
 // Output of the desktop app's Rust code (same inputs). The TS port must produce identical info.
 const REMOTE =
@@ -20,6 +21,7 @@ describe('matches the Rust implementation', () => {
         today: row.today,
         downloadedJson: row.remote ? REMOTE : null,
         verifiedRecently: row.verified,
+        embedded: EMBEDDED,
       })
       expect(got).toEqual(row.info)
     })
