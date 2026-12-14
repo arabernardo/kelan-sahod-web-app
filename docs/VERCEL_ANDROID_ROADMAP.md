@@ -45,7 +45,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 - [ ] Existing GitHub Pages deployment still succeeds.
 - [ ] Vercel deploys automatically without a second Vercel deployment workflow.
 
-## Part B — Android (not started)
+## Part B — Android
 
 Start only after Part A is complete. Use a separate feature branch from updated `main` if the Part A branch has been merged.
 
@@ -62,6 +62,43 @@ Start only after Part A is complete. Use a separate feature branch from updated 
 | B9 | Configure icon, splash, version and system bars | `assets/`, `android/app/src/main/res/`, `AndroidManifest.xml`, `android/app/build.gradle` |
 | B10 | Generate and test debug APK; add useful npm scripts | `package.json`, `android/` |
 | B11 | Prepare signed AAB; keep signing secrets outside Git | `.gitignore`, `android/app/build.gradle`, local signing configuration |
+
+### B1 — Mobile acceptance results
+
+Status: COMPLETED
+
+- [x] Setup screen: 6/6 passed.
+- [x] Home screen: 6/6 passed.
+- [x] Settings screen: 6/6 passed.
+- [x] General mobile experience: 8/8 passed.
+- [x] All six viewport sizes tested.
+
+Total: 26/26 acceptance checks passed.
+
+No mobile responsiveness defects were reported.
+
+### B2 — Mobile UI improvements
+
+Status: CLOSED — NO CHANGES REQUIRED
+
+- [x] Countdown text sizing verified.
+- [x] Payday Today text sizing verified.
+- [x] Touch targets verified.
+- [x] Landscape responsiveness verified.
+- [x] Animation overflow verified.
+
+Decision:
+Preserve the existing UI and CSS implementation.
+No application code changes are required.
+
+Deferred to B5:
+- Native Android safe-area handling.
+- Status bar and navigation bar overlap.
+- Native WebView rendering.
+- Animation performance on physical Android devices.
+- Native keyboard behavior.
+
+Next milestone: B3 — Install Capacitor dependencies.
 
 ### Android acceptance checklist
 
