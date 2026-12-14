@@ -5,7 +5,7 @@
 ## Live websites
 
 - [GitHub Pages](https://arabernardo.github.io/kelan-sahod-web-app/)
-- Vercel: add the confirmed production URL here.
+- [Vercel](https://kelan-sahod-web-app.vercel.app/)
 
 ## Run locally
 
