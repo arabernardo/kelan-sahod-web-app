@@ -2,45 +2,83 @@
 
 "When is payday?" countdown in Tagalog/English. Pure web app: **Vue 3 + TypeScript + Vant + Vite + Pinia**. No Tauri, no Rust.
 
-Live: https://arabernardo.github.io/kelan-sahod-web-app/
+## Live websites
 
-## Run
+- [GitHub Pages](https://arabernardo.github.io/kelan-sahod-web-app/)
+- Vercel: add the confirmed production URL here.
 
+## Run locally
+
+Use Node.js 22 and npm.
+
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
+npm run preview
 ```
-npm install
-npm run dev        # dev server
-npm test           # vitest
-npm run build      # vue-tsc + vite build -> dist/
-```
+
+The build checks TypeScript and generates `dist/`. No backend, database or secret environment variables are required.
 
 ## Structure
 
-- `src/logic/`: all date and payday logic, pure TypeScript. `today` is always a parameter. Vue does no date math.
-  - `civil.ts` dates as `YYYY-MM-DD` strings, `holidays.ts`, `season.ts`, `payday.ts`, `info.ts` (`computePaydayInfo`), `prefs.ts`, `clock.ts`
-- `src/stores/`: Pinia (`settings`, `payday`, `theme`)
-- `src/services/`: localStorage and the holiday download
-- `src/components/`: Vant screens (Setup, Home, Settings), Snow, Confetti
-- `src/copy.ts`: every user-facing string, in both languages
-- `src/data/holidays.json`: proclaimed holidays (the ones that cannot be computed)
+- `src/logic/`: pure TypeScript date and payday logic (`civil.ts`, `holidays.ts`, `season.ts`, `payday.ts`, `info.ts`, `prefs.ts`, `clock.ts`). Today is passed as a parameter.
+- `src/stores/`: Pinia settings, payday and theme stores.
+- `src/services/`: local storage and holiday downloads.
+- `src/components/`: Vant Setup, Home and Settings screens, Snow and Confetti.
+- `src/copy.ts`: Filipino and English text.
+- `src/data/holidays.json`: proclaimed holidays.
 
 ## Rules
 
-- A payday on a weekend or holiday moves **earlier** to the nearest previous working day, never later.
-- The next payday is found by adjusting every candidate first, then taking the earliest date on or after today.
+- A payday on a weekend or holiday moves earlier to the nearest previous working day, never later.
+- Adjust every candidate first, then select the earliest date on or after today.
 - Today is the date in Asia/Manila.
 
 ## Tests
 
-`src/logic/parity.test.ts` checks the TypeScript against a fixture produced by the original Rust code
-(`src/logic/fixtures/rust-golden.json`). The TS port was also compared with Rust on 21,900 dates (2025-2029, four schedules).
+`src/logic/parity.test.ts` checks TypeScript against the original Rust fixture (`src/logic/fixtures/rust-golden.json`). The TypeScript port was also compared with Rust on 21,900 dates (2025–2029, four schedules).
 
-Pretend it is another day: add `?today=2026-12-15` to the address.
+To simulate another day, add `?today=2026-12-15` to the address.
 
 ## Holiday list
 
-Edit `src/data/holidays.json` every year and bump `updated`. The page downloads the file from GitHub (`HOLIDAYS_URL` in `src/services/holidaySync.ts`)
-and uses it when its `updated` is the same or newer than the built-in one. Push to `main` and the list reaches users without a redeploy.
+Edit `src/data/holidays.json` annually and bump `updated`. The app downloads the file from GitHub (`HOLIDAYS_URL` in `src/services/holidaySync.ts`) and uses it when its `updated` is the same or newer than the built-in list. Push to `main` through a pull request; the list reaches users without requiring a website redeploy. Cached or bundled data is used offline.
 
-## Deploy
+## Deployment
 
-Settings > Pages > Source: GitHub Actions. Every push to `main` runs the tests, builds and publishes.
+### Vercel
+
+Connect this repository using Vercel's Git integration.
+
+| Setting | Value |
+|---|---|
+| Framework | Vite |
+| Root directory | Repository root |
+| Node.js | 22.x |
+| Install command | `npm ci` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Production branch | `main` |
+| Environment variables | None required |
+
+Keep `base: './'` in `vite.config.ts` for GitHub Pages and future Android compatibility. Vercel handles its own deployments; do not add another Vercel deployment command to GitHub Actions.
+
+### GitHub Pages
+
+Settings > Pages > Source: GitHub Actions. The existing `.github/workflows/pages.yml` tests, builds and publishes on pushes to `main` or manual runs. Both hosting services build independently by design.
+
+## Continuous integration and branch protection
+
+Planned workflow: `.github/workflows/ci.yml` runs `npm ci`, `npm test` and `npm run build` on pull requests to `main`, pushes to `main`, and manual runs. It does not deploy.
+
+After the workflow has run successfully, configure branch protection for `main`: require pull requests and the CI `check` status, require up-to-date branches, disallow bypassing and force pushes. For solo development, do not require another person's approval. Availability depends on repository visibility and GitHub plan.
+
+Develop on a feature branch, open a pull request, wait for checks, then merge. Vercel and GitHub Pages deploy independently after merging. Never commit private keys or signing passwords.
+
+## Android (planned)
+
+Capacitor will package the same `dist/` files into an Android app. No server-side rendering or backend migration is needed. Android work has not started; do not install Capacitor until Part A is complete.
+
+See [Vercel and Android roadmap](docs/VERCEL_ANDROID_ROADMAP.md) for progress, implementation steps and acceptance criteria.
