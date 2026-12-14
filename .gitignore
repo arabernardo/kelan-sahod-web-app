@@ -3,3 +3,18 @@ dist
 *.log
 .DS_Store
 types/components.d.ts
+
+# Android local environment
+android/local.properties
+android/.gradle/
+android/.idea/
+
+# Android build outputs
+android/build/
+android/app/build/
+
+# Signing credentials
+*.jks
+*.keystore
+android/keystore.properties
+android/key.properties
