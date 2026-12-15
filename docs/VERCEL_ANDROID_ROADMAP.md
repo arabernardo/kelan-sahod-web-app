@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Progress as of 2026-12-15: 6/11 milestones complete (55%). B7 in progress. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
+Progress as of 2026-12-15: 7/11 milestones complete (64%), including milestones with deferred acceptance. B8 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -138,20 +138,24 @@ B6.2–B6.4: 9/9 passed. B6.5–B6.6: 19/19 passed (all individual checks passed
 
 ### B7 — Native persistent storage
 
-Status: IN PROGRESS.
+Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
 
-- [x] B7.1 — Install Capacitor Preferences 8.x. Declared dependency ^8.0.1 independently verified; all 26 installation checklist items selected as passed in the user's checklist.
-- [ ] B7.2 — Implement shared storage adapter.
-- [ ] B7.3 — Migrate existing Android localStorage data.
-- [ ] B7.4 — Initialize storage before mounting Vue.
-- [ ] B7.5 — Serialize native writes and handle persistence failures.
-- [ ] B7.6 — Add automated storage and migration tests.
-- [ ] B7.7 — Android persistence and web regression acceptance.
-- [ ] B7.8 — Final Git verification and documentation.
+- [x] B7.1 — Install Capacitor Preferences 8.x (26/26 reported).
+- [x] B7.2 — Implement shared storage adapter.
+- [x] B7.3 — Migrate existing Android localStorage data.
+- [x] B7.4 — Initialize storage before mounting Vue.
+- [x] B7.5 — Serialize native writes and handle persistence failures (27/27 manual checks).
+- [x] B7.6 — Automated storage and migration tests (45 new tests, 9 test files, 27/27 acceptance checks reported).
+- [ ] B7.7 — Android persistence and web regression acceptance: explicitly skipped by user; deferred to B10.
+- [x] B7.8 — Remote Git verification and roadmap update.
 
-Proposed implementation: retain synchronous reads using an initialized Android in-memory cache; persist native writes asynchronously in order. Web continues using localStorage. Preserve the five existing `kelan-sahod:` keys: schedule, language, appearance, seasonalTheme and holidays. Existing native values take precedence; migrate valid legacy values only when native keys are missing. Retain legacy data during migration. Initialize before Vue mounts to avoid incorrect initial setup or theme. Test migration, fresh install, repeated writes, force-close/reopen and storage failures. Do not uninstall or clear emulator data before migration testing.
+B7.2–B7.4: 37/37 reported passed, including native XML inspection, legacy migration and native precedence. Latest implementation/test commit `9d5cd8bea88238ea1b876ffa7122d0e77ef4db5d`: CI run 49468905549 and Vercel deployment independently verified successful. Local test execution is user-reported.
 
-Next milestone: B7.2–B7.3 — Storage adapter and migration.
+Implemented synchronous reads using initialized Android in-memory cache, asynchronous ordered native writes, legacy migration and startup initialization. Web retains localStorage. Normal Android Back exit waits for queued writes. Native persistence failures are logged.
+
+Deferred to B10 before release: full B7.7 acceptance, including recent-app dismissal, force-stop after writes settle, emulator reboot, native XML inspection and final web regression. Outstanding storage reliability issues: migration failure tracking, indefinitely pending native operations (bounded waiting), retry policy and user-facing failure warnings. Review and resolve or explicitly accept these before release. Force-stop during pending writes cannot guarantee durability. Physical device testing remains deferred until a device is available.
+
+Next milestone: B8 — Background refresh and offline support.
 
 ### Android acceptance checklist
 
