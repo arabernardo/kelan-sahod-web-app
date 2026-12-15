@@ -89,9 +89,13 @@ function refreshOnForeground(): void {
 
   const cached = readCachedList()
 
+  const age = cached
+    ? Date.now() - cached.fetchedAt
+    : Infinity
+
   const needsSync =
-    cached === null ||
-    Date.now() - cached.fetchedAt >= SYNC_EVERY_MS
+    age < 0 ||
+    age >= SYNC_EVERY_MS
 
   if (needsSync) {
     void payday.syncHolidays()
@@ -104,7 +108,9 @@ const onVisible = () => {
   }
 }
 
-
+const onOnline = () => {
+  refreshOnForeground()
+}
 
 onMounted(async () => {
   payday.refresh()
@@ -124,6 +130,8 @@ onMounted(async () => {
     'visibilitychange',
     onVisible,
   )
+
+  window.addEventListener('online', onOnline)
 
   if (Capacitor.getPlatform() === 'android') {
     try {
@@ -162,6 +170,7 @@ onBeforeUnmount(() => {
     'visibilitychange',
     onVisible,
   )
+  window.removeEventListener('online', onOnline)
 
   void backButtonListener?.remove()
   void resumeListener?.remove()

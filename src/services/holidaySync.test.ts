@@ -26,6 +26,7 @@ import {
   isVerified,
   HOLIDAYS_URL,
   VERIFIED_MS,
+  DOWNLOAD_TIMEOUT_MS
 } from './holidaySync'
 
 const holidayText = readFileSync(
@@ -67,7 +68,10 @@ describe('Holiday synchronization', () => {
 
     expect(fetchMock).toHaveBeenCalledWith(
       HOLIDAYS_URL,
-      { cache: 'no-store' },
+      {
+        cache: 'no-store',
+        signal: expect.any(AbortSignal),
+      },
     )
 
     expect(mocks.writeSaved).toHaveBeenCalledWith(
@@ -136,6 +140,62 @@ describe('Holiday synchronization', () => {
       mocks.writeSaved,
     ).not.toHaveBeenCalled()
   })
+
+  it('cancels a holiday download after the timeout', async () => {
+    vi.useFakeTimers()
+
+    try {
+      fetchMock.mockImplementationOnce(
+        (_url: string, options: RequestInit) =>
+          new Promise((_resolve, reject) => {
+            options.signal?.addEventListener(
+              'abort',
+              () => {
+                reject(new Error('Request aborted'))
+              },
+              { once: true },
+            )
+          }),
+      )
+
+      const download = downloadHolidays()
+
+      const assertion = expect(download)
+        .rejects.toThrow('Holiday download timed out')
+
+      await vi.advanceTimersByTimeAsync(
+        DOWNLOAD_TIMEOUT_MS,
+      )
+
+      await assertion
+
+      expect(
+        mocks.writeSaved,
+      ).not.toHaveBeenCalled()
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('does not replace a newer cached holiday list', async () => {
+    const newer = JSON.stringify({
+      ...JSON.parse(holidayText),
+      updated: '2099-01-01',
+    })
+
+    mocks.readSaved.mockReturnValue({
+      text: newer,
+      fetchedAt: NOW,
+    })
+
+    expect(
+      await downloadHolidays(() => NOW),
+    ).toBe(false)
+
+    expect(
+      mocks.writeSaved,
+    ).not.toHaveBeenCalled()
+  })
 })
 
 describe('Cached holiday data', () => {
@@ -191,5 +251,38 @@ describe('Cached holiday data', () => {
 
   it('returns false when no cached list exists', () => {
     expect(isVerified(null, NOW)).toBe(false)
+  })
+
+  it('rejects corrupted cached holiday JSON', () => {
+    mocks.readSaved.mockReturnValue({
+      text: 'invalid JSON',
+      fetchedAt: NOW,
+    })
+
+    expect(readCachedList()).toBeNull()
+  })
+
+  it.each([NaN, Infinity, -1])(
+    'rejects invalid cached timestamp %s',
+    (fetchedAt) => {
+      mocks.readSaved.mockReturnValue({
+        text: holidayText,
+        fetchedAt,
+      })
+
+      expect(readCachedList()).toBeNull()
+    },
+  )
+
+  it('does not verify a future cache timestamp', () => {
+    expect(
+      isVerified(
+        {
+          text: holidayText,
+          fetchedAt: NOW + 60_000,
+        },
+        NOW,
+      ),
+    ).toBe(false)
   })
 })
