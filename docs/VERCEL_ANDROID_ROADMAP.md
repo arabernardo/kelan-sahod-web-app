@@ -2,19 +2,19 @@
 
 ## Scope and decisions
 
-One Vue 3 / TypeScript / Vite / Vant / Pinia codebase. Keep GitHub Pages and Vercel initially. Use Vercel Git integration, GitHub Actions for checks and Pages, and Capacitor with bundled local files for Android. Preserve payday logic and `base: './'`. Proposed development branch: `feat/vercel-android-readiness`. Proposed Android ID: `com.arabernardo.kelansahod`. No backend or secrets required. Target recurring infrastructure cost: PHP 0, subject to free-plan eligibility and limits.
+One Vue 3 / TypeScript / Vite / Vant / Pinia codebase. Keep GitHub Pages and Vercel initially. Use Vercel Git integration, GitHub Actions for checks and Pages, and Capacitor with bundled local files for Android. Preserve payday logic and `base: './'`. Part A branch: `feat/vercel-android-readiness`; current Android branch: `feat/android-readiness`. Android ID: `com.arabernardo.kelansahod`. No backend or secrets required. Target recurring infrastructure cost: PHP 0, subject to free-plan eligibility and limits.
 
 ## Part A — Vercel
 
-Status is based on the user's checked acceptance checklist, not independent execution. The production URL and deployment settings have not been independently verified.
+Status: COMPLETED (7/7 milestones, based on user acceptance). CI and Vercel preview statuses have also been independently inspected. Dashboard settings and branch protection are not independently verified.
 
 - [x] A1 — Create development branch (no file changes).
 - [x] A2 — Verify tests and build (`package.json`, `package-lock.json`, `vite.config.ts`).
-- [ ] A3 — Record confirmation of GitHub connection in Vercel (dashboard only).
-- [ ] A4 — Record production URL and settings in `README.md` (deployment appears complete from acceptance results).
+- [x] A3 — Record confirmation of GitHub connection in Vercel (dashboard only).
+- [x] A4 — Record production URL and settings in `README.md` (deployment appears complete from acceptance results).
 - [x] A5 — Vercel acceptance testing (all 12 checks marked passed).
-- [ ] A6 — Create `.github/workflows/ci.yml`, run CI on a pull request and protect `main` in GitHub settings. Preserve `.github/workflows/pages.yml`.
-- [ ] A7 — Commit `README.md` and this roadmap; merge after required checks pass.
+- [x] A6 — Create `.github/workflows/ci.yml`, run CI on a pull request and protect `main` in GitHub settings. Preserve `.github/workflows/pages.yml`.
+- [x] A7 — Commit `README.md` and this roadmap; merge after required checks pass.
 
 ### Vercel configuration
 
@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Start only after Part A is complete. Use a separate feature branch from updated `main` if the Part A branch has been merged.
+Progress as of 2026-12-15: 6/11 milestones complete (55%). B7 in progress. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -98,22 +98,75 @@ Deferred to B5:
 - Animation performance on physical Android devices.
 - Native keyboard behavior.
 
-Next milestone: B3 — Install Capacitor dependencies.
+### B3 — Install Capacitor dependencies
+
+Status: COMPLETED — 26/26 acceptance checks passed. Core, Android and CLI major version 8 verified; web regression passed.
+
+### B4 — Initialize Android project
+
+Status: COMPLETED — 26/26 acceptance checks passed. App ID `com.arabernardo.kelansahod`, webDir `dist`, generated Android project and bundled assets verified.
+
+### B5 — First native Android application
+
+Status: COMPLETED WITH DEFERRED CHECKS.
+
+- Native build, emulator installation, navigation, keyboard and layout accepted.
+- B5.8 safe-area improvements: 20/20 passed; all four insets handled in CSS.
+- Final B5 acceptance: 40/46 passed, 0 failed, 6 deferred; Git verification 11/11.
+- Android scripts `android:sync` and `android:open` added.
+- Known startup safe-area injection error: recovery verified; retain as a documented limitation.
+
+Deferred to B8: offline cold startup and offline payday countdown.
+
+Deferred to B10: SDK API 36 installation verification, camera cutout clearance, seasonal animation performance, touch and scrolling performance.
+
+Physical Android device testing remains deferred until a device is available; not counted as passed.
+
+### B6 — Android navigation and feedback browser
+
+Status: COMPLETED.
+
+- [x] B6.1 — Install App and Browser plugins (major version 8).
+- [x] B6.2 — Android Back handling.
+- [x] B6.3 — Settings to Home.
+- [x] B6.4 — Cancel unsaved payday edits.
+- [x] B6.5 — Native feedback browser.
+- [x] B6.6 — Preserve web feedback behavior.
+- [x] B6.7 — Final acceptance and Git verification.
+
+B6.2–B6.4: 9/9 passed. B6.5–B6.6: 19/19 passed (all individual checks passed; duplicate label caused an 18/19 display count). B6.7: 25/25 passed, no issues reported. Implementation commit `0466106dda8530905b924bc4f9f78a2d07e51063` independently reviewed; CI and Vercel deployment successful. Blocked web pop-up detection remains a known limitation.
+
+### B7 — Native persistent storage
+
+Status: IN PROGRESS.
+
+- [x] B7.1 — Install Capacitor Preferences 8.x. Declared dependency ^8.0.1 independently verified; all 26 installation checklist items selected as passed in the user's checklist.
+- [ ] B7.2 — Implement shared storage adapter.
+- [ ] B7.3 — Migrate existing Android localStorage data.
+- [ ] B7.4 — Initialize storage before mounting Vue.
+- [ ] B7.5 — Serialize native writes and handle persistence failures.
+- [ ] B7.6 — Add automated storage and migration tests.
+- [ ] B7.7 — Android persistence and web regression acceptance.
+- [ ] B7.8 — Final Git verification and documentation.
+
+Proposed implementation: retain synchronous reads using an initialized Android in-memory cache; persist native writes asynchronously in order. Web continues using localStorage. Preserve the five existing `kelan-sahod:` keys: schedule, language, appearance, seasonalTheme and holidays. Existing native values take precedence; migrate valid legacy values only when native keys are missing. Retain legacy data during migration. Initialize before Vue mounts to avoid incorrect initial setup or theme. Test migration, fresh install, repeated writes, force-close/reopen and storage failures. Do not uninstall or clear emulator data before migration testing.
+
+Next milestone: B7.2–B7.3 — Storage adapter and migration.
 
 ### Android acceptance checklist
 
 - [ ] Installs and launches offline.
-- [ ] Initial setup and numeric keyboard work; invalid values rejected.
-- [ ] Payday calculations match web, including weekend and holiday adjustments.
-- [ ] No clipping or horizontal scrolling; system bars do not cover content.
-- [ ] Portrait and landscape work.
-- [ ] Android back button and feedback link work.
+- [x] Initial setup and numeric keyboard work; invalid values rejected.
+- [x] Payday calculations match web, including weekend and holiday adjustments.
+- [x] No clipping or horizontal scrolling; system bars do not cover content.
+- [x] Portrait and landscape work.
+- [x] Android back button and feedback link work.
 - [ ] Language, theme and schedule survive force-close and reopening.
 - [ ] Countdown refreshes after midnight and on resume.
 - [ ] Holiday download and offline fallback work.
 - [ ] Seasonal animations perform smoothly.
 - [ ] Icon and splash screen display correctly.
-- [ ] Existing web tests and builds pass.
+- [x] Existing web tests and builds pass.
 - [ ] Debug APK tested on a physical device.
 - [ ] Signed release bundle prepared without committing secrets.
 
@@ -123,4 +176,4 @@ GitHub Actions CI checks code; Pages workflow deploys GitHub Pages; Vercel Git i
 
 ## Review limitations
 
-Initial review inspected repository source only. No independent build, physical Android test or deployment verification was performed. Update this document as each step is verified. Google Play publishing is a later phase.
+Acceptance results are user-reported unless explicitly described as independently inspected. Remote source, selected commits, CI and Vercel statuses have been independently inspected; local builds and emulator tests have not been independently executed. Physical device testing remains deferred. Google Play publishing is a later phase. Update this document as each step is verified.
