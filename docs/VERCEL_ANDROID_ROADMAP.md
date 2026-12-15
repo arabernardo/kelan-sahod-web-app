@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Progress as of 2026-12-15: 7/11 milestones complete (64%), including milestones with deferred acceptance. B8 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
+Progress as of 2026-12-15: 8/11 milestones complete (73%), including milestones with deferred acceptance. B9 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -116,7 +116,7 @@ Status: COMPLETED WITH DEFERRED CHECKS.
 - Android scripts `android:sync` and `android:open` added.
 - Known startup safe-area injection error: recovery verified; retain as a documented limitation.
 
-Deferred to B8: offline cold startup and offline payday countdown.
+Deferred to B10: offline cold startup and offline payday countdown from a cold launch (warm offline countdown passed in B8).
 
 Deferred to B10: SDK API 36 installation verification, camera cutout clearance, seasonal animation performance, touch and scrolling performance.
 
@@ -155,7 +155,24 @@ Implemented synchronous reads using initialized Android in-memory cache, asynchr
 
 Deferred to B10 before release: full B7.7 acceptance, including recent-app dismissal, force-stop after writes settle, emulator reboot, native XML inspection and final web regression. Outstanding storage reliability issues: migration failure tracking, indefinitely pending native operations (bounded waiting), retry policy and user-facing failure warnings. Review and resolve or explicitly accept these before release. Force-stop during pending writes cannot guarantee durability. Physical device testing remains deferred until a device is available.
 
-Next milestone: B8 — Background refresh and offline support.
+### B8 — Background refresh and offline support
+
+Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
+
+- [x] B8.1 — Review existing refresh logic.
+- [x] B8.2 — Native Android resume handling.
+- [x] B8.3 — Automatic countdown refresh and duplicate request prevention.
+- [x] B8.4 — Holiday network download timeout (10 seconds).
+- [x] B8.5 — Offline fallback, cache validation, older-list protection and best-effort reconnect handling.
+- [x] B8.6 — Development-only date simulation.
+- [x] B8.7 — Consolidated essential acceptance (extended checks deferred).
+- [x] B8.8 — Remote Git verification and documentation.
+
+User-reported acceptance: B8.1–B8.3 10/10; B8.4–B8.5 10/10; B8.6 8/8; total 28/28. Added 19 automated cases (7 holiday sync and 12 clock); all 10 test files reported passing. Remote source inspected; implementation commit `a13c57cc2f04af968858767a94ed79d57824da07`, CI run 49473042479 and Vercel deployment verified successful.
+
+Deferred to B10: actual background midnight rollover, overlapping request verification, offline cold startup with and without cache, and adverse-network recovery. Reconnect is best-effort; network timeout does not bound native storage writes. A reconnect with a fresh cache or an active request may not trigger a new download. Offline holiday data may be outdated; web cold startup offline is not guaranteed. Device clock remains the time source. Retain B7 storage reliability follow-ups.
+
+Next milestone: B9 — Android branding, icon, splash screen and version configuration.
 
 ### Android acceptance checklist
 
