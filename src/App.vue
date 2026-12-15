@@ -5,7 +5,10 @@ import SettingsScreen from './components/SettingsScreen.vue'
 import SetupScreen from './components/SetupScreen.vue'
 import Snow from './components/Snow.vue'
 import { copy } from './copy'
-import { SYNC_EVERY_MS } from './services/holidaySync'
+import {
+  readCachedList,
+  SYNC_EVERY_MS,
+} from './services/holidaySync'
 import { usePaydayStore } from './stores/payday'
 import { useSettingsStore } from './stores/settings'
 import { useThemeStore } from './stores/theme'
@@ -36,6 +39,7 @@ function onCancel() {
 
 // Handle native Android back navigation.
 let backButtonListener: PluginListenerHandle | undefined
+let resumeListener: PluginListenerHandle | undefined
 
 let isExiting = false
 
@@ -79,33 +83,88 @@ function handleAndroidBack() {
 const REFRESH_EVERY_MS = 60_000
 let refreshTimer: ReturnType<typeof setInterval> | undefined
 let syncTimer: ReturnType<typeof setInterval> | undefined
-const onVisible = () => {
-  if (document.visibilityState === 'visible') payday.refresh()
+
+function refreshOnForeground(): void {
+  payday.refresh()
+
+  const cached = readCachedList()
+
+  const needsSync =
+    cached === null ||
+    Date.now() - cached.fetchedAt >= SYNC_EVERY_MS
+
+  if (needsSync) {
+    void payday.syncHolidays()
+  }
 }
+
+const onVisible = () => {
+  if (document.visibilityState === 'visible') {
+    refreshOnForeground()
+  }
+}
+
+
 
 onMounted(async () => {
   payday.refresh()
   void payday.syncHolidays()
-  refreshTimer = setInterval(payday.refresh, REFRESH_EVERY_MS)
-  syncTimer = setInterval(() => void payday.syncHolidays(), SYNC_EVERY_MS)
-  document.addEventListener('visibilitychange', onVisible)
 
-  // Register native Android back-button listener.
+  refreshTimer = setInterval(
+    payday.refresh,
+    REFRESH_EVERY_MS,
+  )
+
+  syncTimer = setInterval(
+    () => void payday.syncHolidays(),
+    SYNC_EVERY_MS,
+  )
+
+  document.addEventListener(
+    'visibilitychange',
+    onVisible,
+  )
+
   if (Capacitor.getPlatform() === 'android') {
-    backButtonListener = await CapacitorApp.addListener(
-      'backButton',
-      handleAndroidBack
-    )
+    try {
+      backButtonListener =
+        await CapacitorApp.addListener(
+          'backButton',
+          handleAndroidBack,
+        )
+    } catch (error) {
+      console.warn(
+        '[app] Failed to register back listener',
+        error,
+      )
+    }
+
+    try {
+      resumeListener =
+        await CapacitorApp.addListener(
+          'resume',
+          refreshOnForeground,
+        )
+    } catch (error) {
+      console.warn(
+        '[app] Failed to register resume listener',
+        error,
+      )
+    }
   }
 })
 
 onBeforeUnmount(() => {
   clearInterval(refreshTimer)
   clearInterval(syncTimer)
-  document.removeEventListener('visibilitychange', onVisible)
 
-  // Remove native Android back-button listener.
+  document.removeEventListener(
+    'visibilitychange',
+    onVisible,
+  )
+
   void backButtonListener?.remove()
+  void resumeListener?.remove()
 })
 </script>
 

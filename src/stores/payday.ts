@@ -10,6 +10,8 @@ export const usePaydayStore = defineStore('payday', () => {
   const info = ref<PaydayInfo | null>(null)
   const failed = ref(false)
 
+  let isSyncing = false
+
   /** Recomputes from the saved schedule and today. Cheap, so it runs on a timer and on focus. */
   function refresh(): void {
     const { schedule } = useSettingsStore()
@@ -31,13 +33,23 @@ export const usePaydayStore = defineStore('payday', () => {
       failed.value = true
     }
   }
-
-  /** Downloads the holiday list, then recomputes. Offline is fine: the saved or built-in list stays. */
+  
   async function syncHolidays(): Promise<void> {
+    if (isSyncing) return
+
+    isSyncing = true
+
     try {
-      if (await downloadHolidays()) refresh()
+      if (await downloadHolidays()) {
+        refresh()
+      }
     } catch (error) {
-      console.warn(error)
+      console.warn(
+        '[holidays] Synchronization failed',
+        error,
+      )
+    } finally {
+      isSyncing = false
     }
   }
 
