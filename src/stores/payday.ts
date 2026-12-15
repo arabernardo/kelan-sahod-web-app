@@ -23,7 +23,11 @@ export const usePaydayStore = defineStore('payday', () => {
       const cached = readCachedList()
       info.value = computePaydayInfo({
         schedule,
-        today: todayFor(new Date(), window.location.search),
+        today: todayFor(
+          new Date(),
+          window.location.search,
+          import.meta.env.DEV,
+        ),
         downloadedJson: cached?.text ?? null,
         verifiedRecently: isVerified(cached, Date.now()),
       })

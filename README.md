@@ -40,7 +40,16 @@ The build checks TypeScript and generates `dist/`. No backend, database or secre
 
 `src/logic/parity.test.ts` checks TypeScript against the original Rust fixture (`src/logic/fixtures/rust-golden.json`). The TypeScript port was also compared with Rust on 21,900 dates (2025–2029, four schedules).
 
-To simulate another day, add `?today=2026-12-15` to the address.
+### Development date simulation
+
+When running the local development server with `npm run dev`, add `?today=2026-12-15` to the address to simulate another day.
+
+Example:
+http://localhost:5173/?today=2026-12-15
+
+Date simulation is disabled in production builds, including Vercel, GitHub Pages and Android.
+
+Production builds always use the device's current time converted to Asia/Manila.
 
 ## Holiday list
 
