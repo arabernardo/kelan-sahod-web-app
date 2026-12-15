@@ -13,6 +13,7 @@ import type { Schedule } from './types'
 import { App as CapacitorApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
 import type { PluginListenerHandle } from '@capacitor/core'
+import { flushStorage } from './services/storage'
 
 type Screen = 'setup' | 'home' | 'settings'
 
@@ -36,6 +37,30 @@ function onCancel() {
 // Handle native Android back navigation.
 let backButtonListener: PluginListenerHandle | undefined
 
+let isExiting = false
+
+async function exitAndroidApp(): Promise<void> {
+  if (isExiting) return
+
+  isExiting = true
+
+  try {
+    const persisted = await flushStorage()
+
+    if (!persisted) {
+      console.warn(
+        '[storage] Some preferences could not be saved',
+      )
+    }
+
+    await CapacitorApp.exitApp()
+  } catch (error) {
+    console.warn('[app] Failed to exit Android app', error)
+  } finally {
+    isExiting = false
+  }
+}
+
 function handleAndroidBack() {
   if (screen.value === 'settings') {
     screen.value = settings.schedule ? 'home' : 'setup'
@@ -47,10 +72,8 @@ function handleAndroidBack() {
     return
   }
 
-  void CapacitorApp.exitApp()
+  void exitAndroidApp()
 }
-
-// Keep the countdown fresh if the page stays open...
 
 // Keep the countdown fresh if the page stays open past midnight or comes back from the background.
 const REFRESH_EVERY_MS = 60_000

@@ -28,12 +28,26 @@ export function isVerified(cached: CachedList | null, now: number): boolean {
   return cached !== null && now - cached.fetchedAt < VERIFIED_MS
 }
 
-/** Resolves true when a valid list was downloaded and saved. Throws on network or content errors. */
+/**
+ * Resolves true when a valid list was downloaded.
+ * Persistence failures are logged separately.
+ * Throws on network or content errors.
+ */
 export async function downloadHolidays(now: () => number = Date.now): Promise<boolean> {
   const response = await fetch(HOLIDAYS_URL, { cache: 'no-store' })
   if (!response.ok) throw new Error(`holiday list: HTTP ${response.status}`)
   const text = await response.text()
   if (usableRemote(text) === null) throw new Error('the downloaded holiday list is not valid')
-  writeSaved('holidays', { text, fetchedAt: now() } satisfies CachedList)
+  const persisted = await writeSaved('holidays', {
+    text,
+    fetchedAt: now(),
+  } satisfies CachedList)
+
+  if (!persisted) {
+    console.warn(
+      '[holidays] Downloaded list could not be persisted',
+    )
+  }
+
   return true
 }

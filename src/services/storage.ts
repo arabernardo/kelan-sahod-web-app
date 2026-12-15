@@ -26,6 +26,7 @@ let initialization: Promise<void> | undefined
 
 // Keep native writes in the order they were requested.
 let pendingWrite: Promise<void> = Promise.resolve()
+const failedWrites = new Set<string>()
 
 function readLocalRaw(key: string): string | null {
   try {
@@ -35,11 +36,13 @@ function readLocalRaw(key: string): string | null {
   }
 }
 
-function writeLocalRaw(key: string, raw: string): void {
+function writeLocalRaw(key: string, raw: string): boolean {
   try {
     localStorage.setItem(PREFIX + key, raw)
-  } catch {
-    // Storage may be unavailable or full.
+    return true
+  } catch (error) {
+    console.warn(`[storage] Failed to save ${key}`, error)
+    return false
   }
 }
 
@@ -159,47 +162,69 @@ export function readSaved(key: string): unknown {
   return parseSaved(raw)
 }
 
+
 export function writeSaved(
   key: string,
   value: unknown,
-): void {
+): Promise<boolean> {
   let raw: string | undefined
 
   try {
     raw = JSON.stringify(value)
-  } catch {
-    return
+  } catch (error) {
+    console.warn(
+      `[storage] Failed to serialize ${key}`,
+      error,
+    )
+
+    return Promise.resolve(false)
   }
 
-  if (raw === undefined) return
+  if (raw === undefined) {
+    return Promise.resolve(false)
+  }
 
+  // Keep web storage behavior unchanged.
   if (!isAndroid) {
-    writeLocalRaw(key, raw)
-    return
+    return Promise.resolve(writeLocalRaw(key, raw))
   }
 
-  // Make the new value immediately available to the app.
+  // Update the cache immediately.
   nativeCache.set(key, raw)
 
   const serialized = raw
 
-  // Persist native writes sequentially.
-  pendingWrite = pendingWrite
-    .then(() =>
-      Preferences.set({
+  // Queue the native write.
+  const result = pendingWrite.then(async () => {
+    try {
+      await Preferences.set({
         key: PREFIX + key,
         value: serialized,
-      }),
-    )
-    .catch((error: unknown) => {
+      })
+
+      failedWrites.delete(key)
+
+      return true
+    } catch (error) {
+      failedWrites.add(key)
+
       console.warn(
         `[storage] Failed to save ${key}`,
         error,
       )
-    })
+
+      return false
+    }
+  })
+
+  // A failed write must not block subsequent writes.
+  pendingWrite = result.then(() => undefined)
+
+  return result
 }
 
-// Allow callers and tests to wait for queued native writes.
-export function flushStorage(): Promise<void> {
-  return pendingWrite
+export async function flushStorage(): Promise<boolean> {
+  await pendingWrite
+
+  return failedWrites.size === 0
 }
