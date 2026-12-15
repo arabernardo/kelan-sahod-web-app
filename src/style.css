@@ -118,16 +118,36 @@ body {
 /* ---------- layout (phone first, two columns on wide screens) ---------- */
 
 .shell {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
   width: 100%;
   max-width: 1040px;
   min-height: 100dvh;
   margin: 0 auto;
-  padding: clamp(16px, 5vw, 28px);
-  padding-bottom: max(clamp(16px, 5vw, 28px), env(safe-area-inset-bottom));
+
+  --shell-padding: clamp(16px, 5vw, 28px);
+
+  padding-top: max(
+    var(--shell-padding),
+    var(--safe-area-inset-top, 0px),
+    env(safe-area-inset-top, 0px)
+  );
+
+  padding-bottom: max(
+    var(--shell-padding),
+    var(--safe-area-inset-bottom, 0px),
+    env(safe-area-inset-bottom, 0px)
+  );
+
+  padding-left: max(
+    var(--shell-padding),
+    var(--safe-area-inset-left, 0px),
+    env(safe-area-inset-left, 0px)
+  );
+
+  padding-right: max(
+    var(--shell-padding),
+    var(--safe-area-inset-right, 0px),
+    env(safe-area-inset-right, 0px)
+  );
 }
 
 .shell .van-cell-group--inset {
