@@ -10,6 +10,9 @@ import { usePaydayStore } from './stores/payday'
 import { useSettingsStore } from './stores/settings'
 import { useThemeStore } from './stores/theme'
 import type { Schedule } from './types'
+import { App as CapacitorApp } from '@capacitor/app'
+import { Capacitor } from '@capacitor/core'
+import type { PluginListenerHandle } from '@capacitor/core'
 
 type Screen = 'setup' | 'home' | 'settings'
 
@@ -30,6 +33,25 @@ function onCancel() {
   if (settings.schedule) screen.value = 'home'
 }
 
+// Handle native Android back navigation.
+let backButtonListener: PluginListenerHandle | undefined
+
+function handleAndroidBack() {
+  if (screen.value === 'settings') {
+    screen.value = settings.schedule ? 'home' : 'setup'
+    return
+  }
+
+  if (screen.value === 'setup' && settings.schedule) {
+    onCancel()
+    return
+  }
+
+  void CapacitorApp.exitApp()
+}
+
+// Keep the countdown fresh if the page stays open...
+
 // Keep the countdown fresh if the page stays open past midnight or comes back from the background.
 const REFRESH_EVERY_MS = 60_000
 let refreshTimer: ReturnType<typeof setInterval> | undefined
@@ -38,18 +60,29 @@ const onVisible = () => {
   if (document.visibilityState === 'visible') payday.refresh()
 }
 
-onMounted(() => {
+onMounted(async () => {
   payday.refresh()
   void payday.syncHolidays()
   refreshTimer = setInterval(payday.refresh, REFRESH_EVERY_MS)
   syncTimer = setInterval(() => void payday.syncHolidays(), SYNC_EVERY_MS)
   document.addEventListener('visibilitychange', onVisible)
+
+  // Register native Android back-button listener.
+  if (Capacitor.getPlatform() === 'android') {
+    backButtonListener = await CapacitorApp.addListener(
+      'backButton',
+      handleAndroidBack
+    )
+  }
 })
 
 onBeforeUnmount(() => {
   clearInterval(refreshTimer)
   clearInterval(syncTimer)
   document.removeEventListener('visibilitychange', onVisible)
+
+  // Remove native Android back-button listener.
+  void backButtonListener?.remove()
 })
 </script>
 
