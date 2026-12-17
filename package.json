@@ -16,7 +16,8 @@
     "android:open": "cap open android",
     "branding:generate": "node scripts/generate-branding.mjs",
     "android:assets": "capacitor-assets generate --android",
-    "android:apk": "npm run android:sync && cd android && gradlew.bat assembleDebug"
+    "android:apk": "npm run android:sync && cd android && gradlew.bat assembleDebug",
+    "android:aab": "npm run android:sync && cd android && gradlew.bat :app:verifyReleaseSigning :app:bundleRelease"
   },
   "dependencies": {
     "@capacitor/android": "^8.7.1",
