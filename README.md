@@ -86,9 +86,57 @@ After the workflow has run successfully, configure branch protection for `main`:
 
 Develop on a feature branch, open a pull request, wait for checks, then merge. Vercel and GitHub Pages deploy independently after merging. Never commit private keys or signing passwords.
 
-## Android (planned)
+## Android
 
-Capacitor will package the same `dist/` files into an Android app. No server-side rendering or backend migration is needed. Android work has not started; do not install Capacitor until Part A is complete.
+Kelan Sahod uses Capacitor to package the same `dist/` files into a native Android application. No server-side rendering or backend migration is required.
+
+### Application configuration
+
+| Configuration | Value |
+|---|---|
+| Application name | Kelan Sahod |
+| Application ID | `com.arabernardo.kelansahod` |
+| Target release version | 1.0.0 |
+| Target Android versionCode | 2 |
+| Minimum Android SDK | 24 |
+| Compile Android SDK | 36 |
+| Target Android SDK | 36 |
+
+### Android development
+
+Use Node.js 22, Android Studio and Android SDK API 36.
+
+From the repository root:
+
+```sh
+npm ci
+npm run android:sync
+npm run android:open
+```
+
+### Build debug APK on Windows
+
+```sh
+npm run android:apk
+```
+
+Generated APK:
+
+`android/app/build/outputs/apk/debug/app-debug.apk`
+
+Install on a connected Android emulator:
+
+```sh
+adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+If multiple devices are connected, select the intended emulator using `adb -s <device-id> install -r ...`.
+
+### Release status
+
+Version 1.0.0 is undergoing release preparation. Signed Android App Bundle generation and release-build verification are tracked in the official development roadmap. The target versionCode assumes no conflicting previous Google Play uploads.
+
+Physical device testing, deferred acceptance checks and Google Play publishing remain pending. Signing keys and credentials must never be committed to Git.
 
 See [Vercel and Android roadmap](docs/VERCEL_ANDROID_ROADMAP.md) for progress, implementation steps and acceptance criteria.
 
