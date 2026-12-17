@@ -16,7 +16,12 @@ import type { Schedule } from './types'
 import { App as CapacitorApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
 import type { PluginListenerHandle } from '@capacitor/core'
-import { flushStorage } from './services/storage'
+import {
+  canRetryStorage,
+  flushStorage,
+  hasStorageIssue,
+  retryFailedStorage,
+} from './services/storage'
 
 type Screen = 'setup' | 'home' | 'settings'
 
@@ -43,6 +48,20 @@ let resumeListener: PluginListenerHandle | undefined
 
 let isExiting = false
 
+const isRetryingStorage = ref(false)
+
+async function retryStorage(): Promise<void> {
+  if (isRetryingStorage.value) return
+
+  isRetryingStorage.value = true
+
+  try {
+    await retryFailedStorage()
+  } finally {
+    isRetryingStorage.value = false
+  }
+}
+
 async function exitAndroidApp(): Promise<void> {
   if (isExiting) return
 
@@ -51,10 +70,16 @@ async function exitAndroidApp(): Promise<void> {
   try {
     const persisted = await flushStorage()
 
-    if (!persisted) {
+    if (!persisted || hasStorageIssue.value) {
       console.warn(
-        '[storage] Some preferences could not be saved',
+        '[storage] Some preferences may not be saved',
       )
+
+      const confirmed = window.confirm(
+        copy.storage.exitWarning,
+      )
+
+      if (!confirmed) return
     }
 
     await CapacitorApp.exitApp()
@@ -181,6 +206,32 @@ onBeforeUnmount(() => {
   <main class="shell">
     <Snow v-if="theme.season" :key="theme.season" :season="theme.season" />
 
+    <section
+      v-if="hasStorageIssue"
+      class="storage-warning"
+      role="alert"
+    >
+      <strong>{{ copy.storage.title }}</strong>
+
+      <p>{{ copy.storage.message }}</p>
+
+      <van-button
+        v-if="canRetryStorage"
+        size="small"
+        type="warning"
+        native-type="button"
+        :loading="isRetryingStorage"
+        :disabled="isRetryingStorage"
+        @click="retryStorage"
+      >
+        {{ copy.storage.retry }}
+      </van-button>
+
+      <p v-else>
+        {{ copy.storage.restart }}
+      </p>
+    </section>
+
     <SetupScreen v-if="screen === 'setup'" :initial="settings.schedule" @save="onSave" @cancel="onCancel" />
 
     <SettingsScreen v-else-if="screen === 'settings'" @back="screen = settings.schedule ? 'home' : 'setup'" />
@@ -201,3 +252,26 @@ onBeforeUnmount(() => {
     </div>
   </main>
 </template>
+<style scoped>
+.storage-warning {
+  position: relative;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  background: #fff3d5;
+  color: #744b08;
+  overflow-wrap: anywhere;
+}
+
+.storage-warning p {
+  margin: 6px 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+:global([data-mode='dark']) .storage-warning {
+  background: #392e18;
+  color: #ffe1a0;
+}
+</style>

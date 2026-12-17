@@ -122,6 +122,7 @@ beforeEach(() => {
 })
 
 afterEach(() => {
+  vi.useRealTimers()
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
 })
@@ -591,5 +592,379 @@ describe('Native write queue', () => {
 
     expect(await write).toBe(true)
     expect(await flush).toBe(true)
+  })
+})
+
+
+describe('Native storage reliability', () => {
+  it('bounds a stalled native read', async () => {
+    const storage = await loadStorage('android')
+
+    vi.useFakeTimers()
+
+    mocks.get.mockImplementationOnce(
+      () => new Promise(() => {}),
+    )
+
+    const initialization = storage.initializeStorage()
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_READ_TIMEOUT_MS,
+    )
+
+    await initialization
+
+    expect(storage.hasStorageIssue.value).toBe(true)
+    expect(mocks.get).toHaveBeenCalledTimes(5)
+  })
+
+  it('does not overwrite native data after a read failure', async () => {
+    webStorage.set(
+      PREFIX + 'schedule',
+      JSON.stringify(savedValues.schedule),
+    )
+
+    mocks.get.mockRejectedValueOnce(
+      new Error('Read failed'),
+    )
+
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    expect(storage.readSaved('schedule')).toEqual(
+      savedValues.schedule,
+    )
+
+    expect(storage.hasStorageIssue.value).toBe(true)
+    expect(mocks.set).not.toHaveBeenCalled()
+  })
+
+  it('tracks failed legacy migrations', async () => {
+    webStorage.set(
+      PREFIX + 'language',
+      JSON.stringify('en'),
+    )
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Migration failed'),
+    )
+
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    expect(storage.readSaved('language')).toBe('en')
+    expect(storage.hasStorageIssue.value).toBe(true)
+    expect(storage.canRetryStorage.value).toBe(true)
+    expect(await storage.flushStorage()).toBe(false)
+  })
+
+  it('recovers a failed migration through retry', async () => {
+    webStorage.set(
+      PREFIX + 'language',
+      JSON.stringify('en'),
+    )
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Migration failed'),
+    )
+
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    expect(
+      await storage.retryFailedStorage(),
+    ).toBe(true)
+
+    expect(
+      nativeStorage.get(PREFIX + 'language'),
+    ).toBe(JSON.stringify('en'))
+
+    expect(storage.hasStorageIssue.value).toBe(false)
+  })
+
+  it('rejects negative legacy holiday timestamps', async () => {
+    webStorage.set(
+      PREFIX + 'holidays',
+      JSON.stringify({
+        text: holidayText,
+        fetchedAt: -1,
+      }),
+    )
+
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    expect(
+      storage.readSaved('holidays'),
+    ).toBeUndefined()
+
+    expect(mocks.set).not.toHaveBeenCalled()
+  })
+
+  it('bounds the caller wait for a stalled write', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    vi.useFakeTimers()
+
+    mocks.set.mockImplementationOnce(
+      () => new Promise(() => {}),
+    )
+
+    const write = storage.writeSaved(
+      'language',
+      'en',
+    )
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_WRITE_TIMEOUT_MS,
+    )
+
+    expect(await write).toBe(false)
+    expect(storage.readSaved('language')).toBe('en')
+    expect(storage.hasStorageIssue.value).toBe(true)
+  })
+
+  it('bounds flushing when a native write stalls', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    vi.useFakeTimers()
+
+    mocks.set.mockImplementationOnce(
+      () => new Promise(() => {}),
+    )
+
+    const write = storage.writeSaved('language', 'en')
+
+    // Allow the queued native write to start.
+    await vi.advanceTimersByTimeAsync(0)
+
+    expect(mocks.set).toHaveBeenCalledTimes(1)
+
+    const flush = storage.flushStorage()
+
+    const onFlush = vi.fn()
+    void flush.then(onFlush)
+
+    await vi.advanceTimersByTimeAsync(
+      Math.max(
+        storage.STORAGE_WRITE_TIMEOUT_MS,
+        storage.STORAGE_FLUSH_TIMEOUT_MS,
+      ) + 1,
+    )
+
+    expect(onFlush).toHaveBeenCalledWith(false)
+    expect(await write).toBe(false)
+    expect(await flush).toBe(false)
+  })
+
+  it('does not allow a newer write to overtake a timed-out write', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    vi.useFakeTimers()
+
+    let finishWrite!: () => void
+
+    mocks.set.mockImplementationOnce(
+      ({ key, value }: {
+        key: string
+        value: string
+      }) =>
+        new Promise<void>((resolve) => {
+          finishWrite = () => {
+            nativeStorage.set(key, value)
+            resolve()
+          }
+        }),
+    )
+
+    const first = storage.writeSaved(
+      'appearance',
+      'light',
+    )
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_WRITE_TIMEOUT_MS,
+    )
+
+    expect(await first).toBe(false)
+
+    const second = storage.writeSaved(
+      'appearance',
+      'dark',
+    )
+
+    await Promise.resolve()
+
+    expect(mocks.set).toHaveBeenCalledTimes(1)
+
+    finishWrite()
+
+    expect(await second).toBe(true)
+
+    expect(
+      nativeStorage.get(PREFIX + 'appearance'),
+    ).toBe(JSON.stringify('dark'))
+
+    expect(storage.hasStorageIssue.value).toBe(false)
+  })
+
+  it('clears a timeout warning after a late successful write', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    vi.useFakeTimers()
+
+    let finishWrite!: () => void
+
+    mocks.set.mockImplementationOnce(
+      () => new Promise<void>((resolve) => {
+        finishWrite = resolve
+      }),
+    )
+
+    const write = storage.writeSaved(
+      'language',
+      'en',
+    )
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_WRITE_TIMEOUT_MS,
+    )
+
+    expect(await write).toBe(false)
+    expect(storage.hasStorageIssue.value).toBe(true)
+
+    finishWrite()
+
+    expect(await storage.flushStorage()).toBe(true)
+    expect(storage.hasStorageIssue.value).toBe(false)
+  })
+
+  it('retries the latest failed preference', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('First write failed'),
+    )
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Second write failed'),
+    )
+
+    await storage.writeSaved('appearance', 'light')
+    await storage.writeSaved('appearance', 'dark')
+
+    expect(
+      await storage.retryFailedStorage(),
+    ).toBe(true)
+
+    expect(mocks.set).toHaveBeenLastCalledWith({
+      key: PREFIX + 'appearance',
+      value: JSON.stringify('dark'),
+    })
+
+    expect(storage.hasStorageIssue.value).toBe(false)
+  })
+
+  it('does not retry while a native write remains unresolved', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    vi.useFakeTimers()
+
+    mocks.set.mockImplementationOnce(
+      () => new Promise(() => {}),
+    )
+
+    const write = storage.writeSaved(
+      'language',
+      'en',
+    )
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_WRITE_TIMEOUT_MS,
+    )
+
+    expect(await write).toBe(false)
+
+    const retry = storage.retryFailedStorage()
+
+    await vi.advanceTimersByTimeAsync(
+      storage.STORAGE_FLUSH_TIMEOUT_MS,
+    )
+
+    expect(await retry).toBe(false)
+    expect(mocks.set).toHaveBeenCalledTimes(1)
+  })
+
+  it('prevents duplicate retry operations', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Write failed'),
+    )
+
+    await storage.writeSaved('language', 'en')
+
+    const first = storage.retryFailedStorage()
+    const second = storage.retryFailedStorage()
+
+    expect(first).toBe(second)
+
+    expect(await first).toBe(true)
+    expect(await second).toBe(true)
+
+    expect(mocks.set).toHaveBeenCalledTimes(2)
+  })
+
+  it('keeps the warning when retry also fails', async () => {
+    const storage = await loadStorage('android')
+
+    await storage.initializeStorage()
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Write failed'),
+    )
+
+    await storage.writeSaved('language', 'en')
+
+    mocks.set.mockRejectedValueOnce(
+      new Error('Retry failed'),
+    )
+
+    expect(
+      await storage.retryFailedStorage(),
+    ).toBe(false)
+
+    expect(storage.hasStorageIssue.value).toBe(true)
+  })
+
+  it('does not invoke native recovery on web', async () => {
+    const storage = await loadStorage('web')
+
+    await storage.initializeStorage()
+
+    expect(await storage.retryFailedStorage()).toBe(true)
+    expect(await storage.flushStorage()).toBe(true)
+    expect(storage.hasStorageIssue.value).toBe(false)
+
+    expect(mocks.get).not.toHaveBeenCalled()
+    expect(mocks.set).not.toHaveBeenCalled()
   })
 })
