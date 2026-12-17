@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Progress as of 2026-12-17: 10/11 milestones complete (91%), including milestones with deferred acceptance. B11 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
+Progress as of 2026-12-17: 11/11 development milestones closed (100% of planned implementation; deferred acceptance remains). B11 release artifact prepared, runtime acceptance deferred. Not approved for public distribution. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -214,7 +214,24 @@ Deferred checks: B10.7.3 (4: midnight/resume, timezone and clock restoration), B
 
 ### B11 — Signed release AAB
 
-Status: NEXT. Target web and Android version 1.0.0, Android versionCode 2 if no conflicting prior uploads. Prepare local signing configuration, keep keystore and credentials out of Git, build and verify signed AAB. Do not merge main or publish to Google Play as part of this milestone. Deferred acceptance and residual reliability limitations must be reviewed before public distribution.
+Status: CLOSED FOR DEVELOPMENT WITH DEFERRED RELEASE ACCEPTANCE (2026-12-17).
+
+- [x] B11.1 — Release readiness review.
+- [x] B11.2 — Align web and Android version 1.0.0, versionCode 2.
+- [x] B11.3 — Generate local signing keystore and secure backup.
+- [x] B11.4 — Configure local signing credentials.
+- [x] B11.5 — Configure Gradle release signing and validation.
+- [x] B11.6 — Add Windows release bundle command.
+- [x] B11.7 — Generate signed AAB (8/8 reported).
+- [x] B11.8 — Verify signature, certificate, archive contents, checksum and backup (11/11 reported).
+- [ ] B11.9 — Release APK generation, signature and emulator runtime acceptance (31 checks deferred at user request).
+- [x] B11.10 — Final source verification and documentation.
+
+Signing readiness 12/12 and B11.7–B11.8 consolidated acceptance 27/27 reported, including 8 remaining signing/Git checks. Implementation commit `bd1f78efe62c9938d758f0d3e09a01aae9a84c65`: CI #34 run 50018360390 and Vercel preview independently verified successful. Signing files and actual local artifacts were not independently inspected. Web and Android version 1.0.0, versionCode 2 and application ID unchanged verified in source.
+
+Windows: `npm run android:aab` builds/syncs and signs the bundle at `android/app/build/outputs/bundle/release/app-release.aab`. Local ignored files: `android/keystore.properties` and `android/kelan-sahod-release.jks`. Keep encrypted backups and never commit credentials or artifacts. User reports matching certificate fingerprints, successful jarsigner verification and bundle backup.
+
+Before public distribution: complete B11.9 (signed APK smoke test on a separate emulator, production safeguards), validate the AAB and test bundle-generated APKs, complete the 23 B10 deferred checks, storage failure-path UI verification and physical-device testing. Review known reliability limitations and current Google Play requirements. No Play Console registration or publishing performed; versionCode 2 assumes no conflicting prior uploads. Keep main untouched until separately authorized.
 
 ### Android acceptance checklist
 
@@ -231,7 +248,8 @@ Status: NEXT. Target web and Android version 1.0.0, Android versionCode 2 if no 
 - [x] Icon and basic splash screen display correctly; extended splash matrix deferred.
 - [x] Existing web tests and builds pass.
 - [ ] Debug APK tested on a physical device.
-- [ ] Signed release bundle prepared without committing secrets.
+- [x] Signed release bundle prepared without committing secrets (user-reported artifact verification; remote signing configuration inspected).
+- [ ] Signed release runtime acceptance and bundle-generated APK testing.
 
 ## Deployment ownership
 
