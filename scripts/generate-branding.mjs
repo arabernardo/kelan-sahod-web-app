@@ -130,4 +130,37 @@ await sharp(background)
   .png()
   .toFile(`${OUTPUT}/icon-background.png`)
 
+
+const SPLASH_SIZE = 2732
+const SPLASH_COIN_SIZE = 600
+
+// Reuse the extracted original gold coin.
+const splashCoin = await sharp(coin)
+  .resize(SPLASH_COIN_SIZE, SPLASH_COIN_SIZE)
+  .png()
+  .toBuffer()
+
+// Generate the light and dark splash artwork.
+for (const filename of [
+  'splash.png',
+  'splash-dark.png',
+]) {
+  await sharp({
+    create: {
+      width: SPLASH_SIZE,
+      height: SPLASH_SIZE,
+      channels: 4,
+      background: GREEN,
+    },
+  })
+    .composite([
+      {
+        input: splashCoin,
+        gravity: 'centre',
+      },
+    ])
+    .png()
+    .toFile(`${OUTPUT}/${filename}`)
+}
+
 console.log('Kelan Sahod branding assets generated.')
