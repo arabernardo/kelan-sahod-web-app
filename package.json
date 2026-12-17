@@ -1,8 +1,8 @@
 {
   "name": "kelan-sahod-web-app",
   "private": true,
-  "version": "0.2.0",
-  "author": "Arianna Maouna Bernardo",
+  "version": "1.0.0",
+  "author": "Arianna Maouna Bernardo <ariannamaounab@gmail.com>",
   "type": "module",
   "scripts": {
     "dev": "vite",
