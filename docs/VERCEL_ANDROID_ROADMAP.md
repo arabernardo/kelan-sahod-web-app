@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Progress as of 2026-12-17: 9/11 milestones complete (82%), including milestones with deferred acceptance. B10 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
+Progress as of 2026-12-17: 10/11 milestones complete (91%), including milestones with deferred acceptance. B11 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -108,7 +108,7 @@ Status: COMPLETED — 26/26 acceptance checks passed. App ID `com.arabernardo.ke
 
 ### B5 — First native Android application
 
-Status: COMPLETED WITH DEFERRED CHECKS.
+Status: COMPLETED FOR EMULATOR DEVELOPMENT; deferred B5 emulator checks closed in B10. Physical testing remains deferred.
 
 - Native build, emulator installation, navigation, keyboard and layout accepted.
 - B5.8 safe-area improvements: 20/20 passed; all four insets handled in CSS.
@@ -116,9 +116,9 @@ Status: COMPLETED WITH DEFERRED CHECKS.
 - Android scripts `android:sync` and `android:open` added.
 - Known startup safe-area injection error: recovery verified; retain as a documented limitation.
 
-Deferred to B10: offline cold startup and offline payday countdown from a cold launch (warm offline countdown passed in B8).
+Closed in B10.7.1–B10.7.2: offline cold startup and offline payday countdown with and without downloaded cache.
 
-Deferred to B10: SDK API 36 installation verification, camera cutout clearance, seasonal animation performance, touch and scrolling performance.
+Closed in B10.1 and B10.5: SDK API 36 installation verification, simulated camera cutout clearance, visual seasonal animation performance, touch and scrolling performance on emulator.
 
 Physical Android device testing remains deferred until a device is available; not counted as passed.
 
@@ -146,14 +146,14 @@ Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
 - [x] B7.4 — Initialize storage before mounting Vue.
 - [x] B7.5 — Serialize native writes and handle persistence failures (27/27 manual checks).
 - [x] B7.6 — Automated storage and migration tests (45 new tests, 9 test files, 27/27 acceptance checks reported).
-- [ ] B7.7 — Android persistence and web regression acceptance: explicitly skipped by user; deferred to B10.
+- [x] B7.7 — Android persistence and web regression acceptance: completed in B10.6 (28/28 reported).
 - [x] B7.8 — Remote Git verification and roadmap update.
 
 B7.2–B7.4: 37/37 reported passed, including native XML inspection, legacy migration and native precedence. Latest implementation/test commit `9d5cd8bea88238ea1b876ffa7122d0e77ef4db5d`: CI run 49468905549 and Vercel deployment independently verified successful. Local test execution is user-reported.
 
 Implemented synchronous reads using initialized Android in-memory cache, asynchronous ordered native writes, legacy migration and startup initialization. Web retains localStorage. Normal Android Back exit waits for queued writes. Native persistence failures are logged.
 
-Deferred to B10 before release: full B7.7 acceptance, including recent-app dismissal, force-stop after writes settle, emulator reboot, native XML inspection and final web regression. Outstanding storage reliability issues: migration failure tracking, indefinitely pending native operations (bounded waiting), retry policy and user-facing failure warnings. Review and resolve or explicitly accept these before release. Force-stop during pending writes cannot guarantee durability. Physical device testing remains deferred until a device is available.
+B10.6 closed B7.7 acceptance, including recent-app dismissal, force-stop after writes settle, emulator reboot, native XML inspection and web regression. B10.9 implemented bounded caller waiting, migration failure tracking, controlled retry and bilingual failure warnings; see B10 for residual limitations. Force-stop during pending writes cannot guarantee durability. Physical device testing remains deferred until a device is available.
 
 ### B8 — Background refresh and offline support
 
@@ -170,7 +170,7 @@ Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
 
 User-reported acceptance: B8.1–B8.3 10/10; B8.4–B8.5 10/10; B8.6 8/8; total 28/28. Added 19 automated cases (7 holiday sync and 12 clock); all 10 test files reported passing. Remote source inspected; implementation commit `a13c57cc2f04af968858767a94ed79d57824da07`, CI run 49473042479 and Vercel deployment verified successful.
 
-Deferred to B10: actual background midnight rollover, overlapping request verification, offline cold startup with and without cache, and adverse-network recovery. Reconnect is best-effort; network timeout does not bound native storage writes. A reconnect with a fresh cache or an active request may not trigger a new download. Offline holiday data may be outdated; web cold startup offline is not guaranteed. Device clock remains the time source. Retain B7 storage reliability follow-ups.
+B10.7.1–B10.7.2 closed offline cold startup with and without cache. B10.7.3–B10.7.4 manual midnight rollover, overlapping request verification and adverse-network recovery remain explicitly deferred by user. Reconnect is best-effort; network timeout does not cancel native storage writes; B10.9 bounds caller waiting separately. A reconnect with a fresh cache or an active request may not trigger a new download. Offline holiday data may be outdated; web cold startup offline is not guaranteed. Device clock remains the time source. See B10.9 for remaining storage limitations.
 
 ### B9 — Android branding
 
@@ -187,38 +187,48 @@ Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
 
 User-reported results: B9.2–B9.3 12/12, B9.4.1 7/7, B9.7 12/12, final acceptance 17/17 (48/48 reported checks, including repeated regression checks). Original green/gold branding retained; green splash background and absence of white flash verified on emulator. Implementation commit `679d311529144ed60ca08f2ef001145b9c46936c`, CI #27 run 49992121315 and Vercel status independently verified successful. Android versionName 0.2.0 and versionCode 1 verified in remote source.
 
-Deferred to B10: extended light/dark and landscape cold startup checks; retain all earlier deferred checks. Target web and Android version 1.0.0 and Android versionCode 2 in B11, conditional on release acceptance and no conflicting prior uploads.
+Extended light/dark and landscape cold startup checks (B10.8) explicitly deferred by user; basic green splash and launcher icon verified. Target web and Android version 1.0.0 and Android versionCode 2 in B11, conditional on release acceptance and no conflicting prior uploads.
 
 ### B10 — Debug APK and consolidated acceptance
 
-Status: NEXT.
+Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE (2026-12-17).
 
-- [ ] B10.1 — Review Android build configuration and local SDK.
-- [ ] B10.2 — Add reusable Windows APK build command.
-- [ ] B10.3 — Generate debug APK.
-- [ ] B10.4 — Install and verify APK on emulator without clearing preferences.
-- [ ] B10.5 — Complete deferred B5 layout and performance checks.
-- [ ] B10.6 — Complete deferred B7 persistence checks.
-- [ ] B10.7 — Complete deferred B8 lifecycle and offline checks.
-- [ ] B10.8 — Complete deferred B9 splash checks.
-- [ ] B10.9 — Review and resolve or explicitly accept outstanding reliability concerns.
-- [ ] B10.10 — Final APK acceptance, Git verification and documentation.
+- [x] B10.1 — Review Android build configuration and local SDK.
+- [x] B10.2 — Add reusable Windows APK build command.
+- [x] B10.3 — Generate debug APK.
+- [x] B10.4 — Install and verify APK on emulator without clearing preferences.
+- [x] B10.5 — Deferred B5 layout and performance checks (emulator).
+- [x] B10.6 — Deferred B7 persistence checks.
+- [ ] B10.7 — Partial: offline cold startup with/without cache passed (10/10); midnight/timezone and extended network resilience (11 checks) explicitly deferred.
+- [ ] B10.8 — Extended splash checks (12 checks) explicitly deferred.
+- [x] B10.9 — Native storage reliability improvements and regression tests.
+- [x] B10.10 — Final APK acceptance, remote Git verification and documentation.
 
-Physical device testing remains deferred and must not be counted as passed. Debug APK is for testing, not a signed production release.
+User-reported B10 results: B10.1–B10.4 22/22; B10.5 12/12; B10.6 28/28; B10.7.1–B10.7.2 10/10; B10.9 27/27. Total 99 passed, 0 unresolved failures, 23 deferred (122 reported checklist items including repeated regression checks). The initially failing flush timeout test was corrected and subsequently passed. All 48 storage tests (14 new), all 10 test files, typecheck, production build, APK generation and in-place emulator installation reported passing. No local commands independently executed.
+
+Implementation commit `81a5fd4b3110d9595e3d68fe3185bbda0bcca8d4` independently reviewed; CI #30 run 50004908247 and Vercel preview status verified successful. Windows `npm run android:apk` builds/syncs and runs assembleDebug; output `android/app/build/outputs/apk/debug/app-debug.apk`. Version 0.2.0, versionCode 1, app ID unchanged.
+
+B10.9: concurrent native reads, 3-second caller timeouts for reads/writes/flush, ordered native write queue, migration failure tracking, latest-value manual retry, bilingual storage warning and exit confirmation. A timeout does not cancel native operations; a permanently unresolved write still blocks subsequent native writes, and restarting may be necessary. Failed reads may use stale legacy data for the session; no automatic migration after failed read. Force-stop/crash during pending writes may lose changes. Failure-state warning/retry/confirmation UI implemented but actual failure-path WebView interaction not independently verified; healthy exit and absence of warning in normal operation reported passed. Retain as pre-publication follow-up.
+
+Deferred checks: B10.7.3 (4: midnight/resume, timezone and clock restoration), B10.7.4 (7: adverse network, timeout, overlapping requests and recovery), B10.8 (12: extended splash). Physical device testing remains deferred and is not counted as passed. Debug APK is for testing, not a production release.
+
+### B11 — Signed release AAB
+
+Status: NEXT. Target web and Android version 1.0.0, Android versionCode 2 if no conflicting prior uploads. Prepare local signing configuration, keep keystore and credentials out of Git, build and verify signed AAB. Do not merge main or publish to Google Play as part of this milestone. Deferred acceptance and residual reliability limitations must be reviewed before public distribution.
 
 ### Android acceptance checklist
 
-- [ ] Installs and launches offline.
+- [x] Installs and launches offline (emulator, with and without cache).
 - [x] Initial setup and numeric keyboard work; invalid values rejected.
 - [x] Payday calculations match web, including weekend and holiday adjustments.
 - [x] No clipping or horizontal scrolling; system bars do not cover content.
 - [x] Portrait and landscape work.
 - [x] Android back button and feedback link work.
-- [ ] Language, theme and schedule survive force-close and reopening.
+- [x] Language, theme and schedule survive force-close and reopening after writes settle (emulator).
 - [ ] Countdown refreshes after midnight and on resume.
-- [ ] Holiday download and offline fallback work.
-- [ ] Seasonal animations perform smoothly.
-- [ ] Icon and splash screen display correctly.
+- [x] Holiday download and offline fallback work (normal sync and offline startup; extended adverse-network checks deferred).
+- [x] Seasonal animations appear smooth in visual emulator checks; physical performance unverified.
+- [x] Icon and basic splash screen display correctly; extended splash matrix deferred.
 - [x] Existing web tests and builds pass.
 - [ ] Debug APK tested on a physical device.
 - [ ] Signed release bundle prepared without committing secrets.
