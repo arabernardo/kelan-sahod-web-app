@@ -3,6 +3,8 @@ import { ref } from 'vue'
 import { copy } from '../copy'
 import { FEEDBACK_URL } from '../services/holidaySync'
 import { useSettingsStore } from '../stores/settings'
+import { Browser } from '@capacitor/browser'
+import { Capacitor } from '@capacitor/core'
 
 defineEmits<{ back: [] }>()
 
@@ -10,10 +12,25 @@ const settings = useSettingsStore()
 const feedbackError = ref(false)
 const appVersion = __APP_VERSION__
 
-// A blocked pop-up is the only way this fails, and then the person sees why.
-function openFeedback() {
-  const opened = window.open(FEEDBACK_URL, '_blank', 'noopener,noreferrer')
-  feedbackError.value = opened === null
+async function openFeedback() {
+  feedbackError.value = false
+
+  try {
+    if (Capacitor.getPlatform() === 'android') {
+      await Browser.open({
+        url: FEEDBACK_URL
+      })
+      return
+    }
+
+    window.open(
+      FEEDBACK_URL,
+      '_blank',
+      'noopener,noreferrer'
+    )
+  } catch {
+    feedbackError.value = true
+  }
 }
 
 const appearances = [

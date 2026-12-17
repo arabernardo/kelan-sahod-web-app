@@ -1,8 +1,8 @@
 {
   "name": "kelan-sahod-web-app",
   "private": true,
-  "version": "0.2.0",
-  "author": "Arianna Maouna Bernardo",
+  "version": "1.0.0",
+  "author": "Arianna Maouna Bernardo <ariannamaounab@gmail.com>",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,17 +10,32 @@
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit",
     "test": "vitest run",
-    "go": "npm run typecheck && npm test && vite build && npm run dev"
+    "go": "npm run typecheck && npm test && vite build && npm run dev",
+    "go:preview": "npm run typecheck && npm test && vite build && npm run preview",
+    "android:sync": "npm run build && cap sync android",
+    "android:open": "cap open android",
+    "branding:generate": "node scripts/generate-branding.mjs",
+    "android:assets": "capacitor-assets generate --android",
+    "android:apk": "npm run android:sync && cd android && gradlew.bat assembleDebug",
+    "android:aab": "npm run android:sync && cd android && gradlew.bat :app:verifyReleaseSigning :app:bundleRelease"
   },
   "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^8.0.5",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/preferences": "^8.0.1",
     "pinia": "^4.1.0",
     "vant": "^4.10.2",
     "vue": "^3.5.47"
   },
   "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1",
     "@types/node": "^26.6.11",
     "@vant/auto-import-resolver": "^1.3.0",
     "@vitejs/plugin-vue": "^6.1.1",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.4.1",

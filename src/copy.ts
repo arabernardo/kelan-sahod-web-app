@@ -226,6 +226,17 @@ const tl = {
     madeBy: (name: string) => `Gawa ni ${name}`,
   },
 
+  storage: {
+    title: 'May problema sa storage',
+    message:
+      'May data na hindi mabasa o hindi pa na-save.',
+    retry: 'I-save ulit',
+    restart:
+      'Subukang buksan ulit ang app.',
+    exitWarning:
+      'May data na baka hindi pa na-save. Lalabas ka pa rin ba?',
+  },
+
   error: {
     message: 'Ay, may nag-error. Subukan ulit.',
     retry: 'Subukan ulit',
@@ -408,6 +419,17 @@ const en: Copy = {
     appLine: (version: string) => `Kelan Sahod v${version}`,
     author: AUTHOR,
     madeBy: (name: string) => `Made by ${name}`,
+  },
+
+  storage: {
+    title: 'Storage issue',
+    message:
+      'Some saved data may be unavailable or not yet saved.',
+    retry: 'Retry saving',
+    restart:
+      'Try reopening the app.',
+    exitWarning:
+      'Some data may not be saved. Exit anyway?',
   },
 
   error: {

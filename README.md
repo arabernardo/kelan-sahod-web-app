@@ -40,7 +40,16 @@ The build checks TypeScript and generates `dist/`. No backend, database or secre
 
 `src/logic/parity.test.ts` checks TypeScript against the original Rust fixture (`src/logic/fixtures/rust-golden.json`). The TypeScript port was also compared with Rust on 21,900 dates (2025–2029, four schedules).
 
-To simulate another day, add `?today=2026-12-15` to the address.
+### Development date simulation
+
+When running the local development server with `npm run dev`, add `?today=2026-12-15` to the address to simulate another day.
+
+Example:
+http://localhost:5173/?today=2026-12-15
+
+Date simulation is disabled in production builds, including Vercel, GitHub Pages and Android.
+
+Production builds always use the device's current time converted to Asia/Manila.
 
 ## Holiday list
 
@@ -77,8 +86,85 @@ After the workflow has run successfully, configure branch protection for `main`:
 
 Develop on a feature branch, open a pull request, wait for checks, then merge. Vercel and GitHub Pages deploy independently after merging. Never commit private keys or signing passwords.
 
-## Android (planned)
+## Android
 
-Capacitor will package the same `dist/` files into an Android app. No server-side rendering or backend migration is needed. Android work has not started; do not install Capacitor until Part A is complete.
+Kelan Sahod uses Capacitor to package the same `dist/` files into a native Android application. No server-side rendering or backend migration is required.
+
+### Application configuration
+
+| Configuration | Value |
+|---|---|
+| Application name | Kelan Sahod |
+| Application ID | `com.arabernardo.kelansahod` |
+| Release candidate version | 1.0.0 |
+| Android versionCode | 2 |
+| Minimum Android SDK | 24 |
+| Compile Android SDK | 36 |
+| Target Android SDK | 36 |
+
+### Android development
+
+Use Node.js 22, Android Studio and Android SDK API 36.
+
+From the repository root:
+
+```sh
+npm ci
+npm run android:sync
+npm run android:open
+```
+
+### Build debug APK on Windows
+
+```sh
+npm run android:apk
+```
+
+Generated APK:
+
+`android/app/build/outputs/apk/debug/app-debug.apk`
+
+Install on a connected Android emulator:
+
+```sh
+adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+If multiple devices are connected, select the intended emulator using `adb -s <device-id> install -r ...`.
+
+### Release status
+
+Version 1.0.0 (versionCode 2) is a release candidate. Signed AAB generation, signature verification, matching certificate fingerprints and backup have been reported successful. Release runtime acceptance is deferred; this is not a public release.
+
+### Build signed AAB on Windows
+
+Keep the private keystore and `android/keystore.properties` locally, with secure encrypted backups. The properties file requires `storeFile`, `storePassword`, `keyAlias` and `keyPassword`. The keystore path is relative to the Android project root. Never commit signing files or passwords.
+
+```sh
+npm run android:aab
+```
+
+Output: `android/app/build/outputs/bundle/release/app-release.aab`.
+
+For future signed APK testing, run `npm run android:sync` from the repository root, then run `gradlew.bat :app:verifyReleaseSigning :app:assembleRelease` from `android/` (use `.\gradlew.bat` in PowerShell). The expected APK is `android/app/build/outputs/apk/release/app-release.apk`. Use a separate emulator to preserve debug application data.
+
+Before public distribution, complete release runtime testing, bundle-generated APK testing, deferred acceptance and physical-device checks. Google Play registration and publishing remain deferred. VersionCode 2 assumes no conflicting prior uploads.
 
 See [Vercel and Android roadmap](docs/VERCEL_ANDROID_ROADMAP.md) for progress, implementation steps and acceptance criteria.
+
+### Branding images
+
+The Android launcher icons are generated from `public/icon.png` (must be 512 × 512) in two steps:
+
+```sh
+npm run branding:generate
+npm run android:assets
+```
+
+1. `branding:generate` runs `scripts/generate-branding.mjs` (uses `sharp`) and writes 1024 × 1024 source images to `assets/`:
+   - `icon-only.png`: the full icon with transparent corners filled with the brand green (`#0d5735`), used for legacy launcher icons.
+   - `icon-foreground.png`: the gold coin cut from the original icon on a transparent background, sized to stay inside the adaptive icon safe area.
+   - `icon-background.png`: brand green with the decorative arc lines.
+2. `android:assets` runs `capacitor-assets generate --android`, which turns `assets/` into the `mipmap-*` launcher icons under `android/app/src/main/res/`.
+
+Rerun both commands after changing `public/icon.png`, and commit `assets/` together with the regenerated Android resources. If the icon layout changes, update the coin crop values (`left`, `top`, `coinSize`) in the script.

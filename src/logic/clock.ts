@@ -24,6 +24,19 @@ export function pretendDate(search: string): IsoDate | null {
   return value ? parseDate(value) : null
 }
 
-export function todayFor(now: Date, search: string): IsoDate {
-  return pretendDate(search) ?? manilaDate(now)
+/**
+ * Returns the current Philippine date.
+ * Date simulation must be explicitly enabled
+ * by the caller for development purposes.
+ */
+export function todayFor(
+  now: Date,
+  search: string,
+  allowOverride = false,
+): IsoDate {
+  if (allowOverride) {
+    return pretendDate(search) ?? manilaDate(now)
+  }
+
+  return manilaDate(now)
 }
