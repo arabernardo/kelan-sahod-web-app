@@ -47,7 +47,7 @@ Framework Vite; root repository root; Node.js 22.x; install `npm ci`; build `npm
 
 ## Part B — Android
 
-Progress as of 2026-12-15: 8/11 milestones complete (73%), including milestones with deferred acceptance. B9 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
+Progress as of 2026-12-17: 9/11 milestones complete (82%), including milestones with deferred acceptance. B10 next. Work on `feat/android-readiness`; keep PR #4 open and do not merge into `main`. Emulator-only development acceptance; physical testing deferred.
 
 | Step | Work | Files |
 |---|---|---|
@@ -172,7 +172,39 @@ User-reported acceptance: B8.1–B8.3 10/10; B8.4–B8.5 10/10; B8.6 8/8; total 
 
 Deferred to B10: actual background midnight rollover, overlapping request verification, offline cold startup with and without cache, and adverse-network recovery. Reconnect is best-effort; network timeout does not bound native storage writes. A reconnect with a fresh cache or an active request may not trigger a new download. Offline holiday data may be outdated; web cold startup offline is not guaranteed. Device clock remains the time source. Retain B7 storage reliability follow-ups.
 
-Next milestone: B9 — Android branding, icon, splash screen and version configuration.
+### B9 — Android branding
+
+Status: COMPLETED FOR DEVELOPMENT WITH DEFERRED ACCEPTANCE.
+
+- [x] B9.1 — Branding asset review.
+- [x] B9.2 — Generate source icons using original branding (Option A).
+- [x] B9.3 — Generate adaptive launcher icons.
+- [x] B9.4 — Native splash screen; B9.4.1 version-specific green splash fix.
+- [x] B9.5 — Verify app name and package ID.
+- [x] B9.6 — Align Android versionName with web (0.2.0), versionCode 1.
+- [x] B9.7 — System bar appearance; no additional changes required.
+- [x] B9.8 — Final acceptance and remote Git verification.
+
+User-reported results: B9.2–B9.3 12/12, B9.4.1 7/7, B9.7 12/12, final acceptance 17/17 (48/48 reported checks, including repeated regression checks). Original green/gold branding retained; green splash background and absence of white flash verified on emulator. Implementation commit `679d311529144ed60ca08f2ef001145b9c46936c`, CI #27 run 49992121315 and Vercel status independently verified successful. Android versionName 0.2.0 and versionCode 1 verified in remote source.
+
+Deferred to B10: extended light/dark and landscape cold startup checks; retain all earlier deferred checks. Target web and Android version 1.0.0 and Android versionCode 2 in B11, conditional on release acceptance and no conflicting prior uploads.
+
+### B10 — Debug APK and consolidated acceptance
+
+Status: NEXT.
+
+- [ ] B10.1 — Review Android build configuration and local SDK.
+- [ ] B10.2 — Add reusable Windows APK build command.
+- [ ] B10.3 — Generate debug APK.
+- [ ] B10.4 — Install and verify APK on emulator without clearing preferences.
+- [ ] B10.5 — Complete deferred B5 layout and performance checks.
+- [ ] B10.6 — Complete deferred B7 persistence checks.
+- [ ] B10.7 — Complete deferred B8 lifecycle and offline checks.
+- [ ] B10.8 — Complete deferred B9 splash checks.
+- [ ] B10.9 — Review and resolve or explicitly accept outstanding reliability concerns.
+- [ ] B10.10 — Final APK acceptance, Git verification and documentation.
+
+Physical device testing remains deferred and must not be counted as passed. Debug APK is for testing, not a signed production release.
 
 ### Android acceptance checklist
 
