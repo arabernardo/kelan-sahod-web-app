@@ -91,3 +91,20 @@ Develop on a feature branch, open a pull request, wait for checks, then merge. V
 Capacitor will package the same `dist/` files into an Android app. No server-side rendering or backend migration is needed. Android work has not started; do not install Capacitor until Part A is complete.
 
 See [Vercel and Android roadmap](docs/VERCEL_ANDROID_ROADMAP.md) for progress, implementation steps and acceptance criteria.
+
+### Branding images
+
+The Android launcher icons are generated from `public/icon.png` (must be 512 × 512) in two steps:
+
+```sh
+npm run branding:generate
+npm run android:assets
+```
+
+1. `branding:generate` runs `scripts/generate-branding.mjs` (uses `sharp`) and writes 1024 × 1024 source images to `assets/`:
+   - `icon-only.png`: the full icon with transparent corners filled with the brand green (`#0d5735`), used for legacy launcher icons.
+   - `icon-foreground.png`: the gold coin cut from the original icon on a transparent background, sized to stay inside the adaptive icon safe area.
+   - `icon-background.png`: brand green with the decorative arc lines.
+2. `android:assets` runs `capacitor-assets generate --android`, which turns `assets/` into the `mipmap-*` launcher icons under `android/app/src/main/res/`.
+
+Rerun both commands after changing `public/icon.png`, and commit `assets/` together with the regenerated Android resources. If the icon layout changes, update the coin crop values (`left`, `top`, `coinSize`) in the script.
