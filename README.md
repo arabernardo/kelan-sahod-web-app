@@ -96,8 +96,8 @@ Kelan Sahod uses Capacitor to package the same `dist/` files into a native Andro
 |---|---|
 | Application name | Kelan Sahod |
 | Application ID | `com.arabernardo.kelansahod` |
-| Target release version | 1.0.0 |
-| Target Android versionCode | 2 |
+| Release candidate version | 1.0.0 |
+| Android versionCode | 2 |
 | Minimum Android SDK | 24 |
 | Compile Android SDK | 36 |
 | Target Android SDK | 36 |
@@ -134,9 +134,21 @@ If multiple devices are connected, select the intended emulator using `adb -s <d
 
 ### Release status
 
-Version 1.0.0 is undergoing release preparation. Signed Android App Bundle generation and release-build verification are tracked in the official development roadmap. The target versionCode assumes no conflicting previous Google Play uploads.
+Version 1.0.0 (versionCode 2) is a release candidate. Signed AAB generation, signature verification, matching certificate fingerprints and backup have been reported successful. Release runtime acceptance is deferred; this is not a public release.
 
-Physical device testing, deferred acceptance checks and Google Play publishing remain pending. Signing keys and credentials must never be committed to Git.
+### Build signed AAB on Windows
+
+Keep the private keystore and `android/keystore.properties` locally, with secure encrypted backups. The properties file requires `storeFile`, `storePassword`, `keyAlias` and `keyPassword`. The keystore path is relative to the Android project root. Never commit signing files or passwords.
+
+```sh
+npm run android:aab
+```
+
+Output: `android/app/build/outputs/bundle/release/app-release.aab`.
+
+For future signed APK testing, run `npm run android:sync` from the repository root, then run `gradlew.bat :app:verifyReleaseSigning :app:assembleRelease` from `android/` (use `.\gradlew.bat` in PowerShell). The expected APK is `android/app/build/outputs/apk/release/app-release.apk`. Use a separate emulator to preserve debug application data.
+
+Before public distribution, complete release runtime testing, bundle-generated APK testing, deferred acceptance and physical-device checks. Google Play registration and publishing remain deferred. VersionCode 2 assumes no conflicting prior uploads.
 
 See [Vercel and Android roadmap](docs/VERCEL_ANDROID_ROADMAP.md) for progress, implementation steps and acceptance criteria.
 
