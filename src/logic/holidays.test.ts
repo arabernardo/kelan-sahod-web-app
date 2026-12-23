@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { addDays } from './civil'
+import { adjustPayday, monthHolidays } from './payday'
 import {
   computedHolidays,
   easterSunday,
@@ -120,6 +121,15 @@ describe('the built-in list (src/data/holidays.json)', () => {
     expect(embedded.holidays.length).toBeGreaterThan(0)
     expect(validateRemote(embedded)).toBeNull()
     expect(usableRemote(EMBEDDED_MOVABLE_JSON)).not.toBeNull()
+  })
+
+  it.each([2026, 2027])('includes proclaimed Christmas Eve and All Souls Day in %i', (year) => {
+    const h = Holidays.build(year, year, embeddedMovable().holidays)
+    expect(h.nameOn(`${year}-11-02`)).toBe("All Souls' Day")
+    expect(monthHolidays(`${year}-12-23`, h)).toContainEqual(
+      expect.objectContaining({ date: `${year}-12-24`, name: 'Christmas Eve', state: 'upcoming' }),
+    )
+    expect(adjustPayday(`${year}-12-25`, h).actualDate).toBe(`${year}-12-23`)
   })
 
   it('has no duplicate dates', () => {

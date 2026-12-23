@@ -4,7 +4,7 @@
    component follows the same colors. */
 
 :root {
-  color-scheme: light;
+  color-scheme: only light;
 
   --bg: #f1efe6;
   --surface: #fbfaf4;
@@ -29,8 +29,13 @@
     -apple-system, sans-serif;
 }
 
+:root[data-mode='light'] {
+  /* Explicit light mode must not be automatically darkened by the browser. */
+  color-scheme: only light;
+}
+
 :root[data-mode='dark'] {
-  color-scheme: dark;
+  color-scheme: only dark;
 
   --bg: #0a1615;
   --surface: #12231f;
