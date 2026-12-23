@@ -22,6 +22,7 @@ export const useThemeStore = defineStore('theme', () => {
   watchEffect(() => {
     const root = document.documentElement
     root.dataset.mode = mode.value
+    document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', `only ${mode.value}`)
     root.classList.toggle('van-theme-dark', mode.value === 'dark') // Vant's own dark colors
     if (season.value) root.dataset.theme = season.value
     else delete root.dataset.theme

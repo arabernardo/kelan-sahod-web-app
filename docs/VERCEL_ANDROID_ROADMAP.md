@@ -258,3 +258,9 @@ GitHub Actions CI checks code; Pages workflow deploys GitHub Pages; Vercel Git i
 ## Review limitations
 
 Acceptance results are user-reported unless explicitly described as independently inspected. Remote source, selected commits, CI and Vercel statuses have been independently inspected; local builds and emulator tests have not been independently executed. Physical device testing remains deferred. Google Play publishing is a later phase. Update this document as each step is verified.
+
+### Post-development fixes — 2026-12-23
+
+- Add proclaimed Christmas Eve and All Souls' Day for 2026 and 2027 (Proclamations 1006 and 1427); bump holiday data revision. Keep year-specific holidays in JSON, not permanent recurring rules. Regression tests cover the December list and payday adjustment.
+- Explicit CSS and document color scheme follow selected appearance; Android WebView automatic darkening disabled where supported. Preserve seasonal palettes and system appearance option.
+- Phone verification and native rebuild remain required; existing signed AAB predates these fixes and must be regenerated before distribution. Main merge remains a separate decision.
